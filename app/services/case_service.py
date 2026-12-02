@@ -12,7 +12,7 @@ from app.models.case import (
     Case,
     CaseCategory,
     ConsentStatus,
-    CurrentHousingSituation,
+    CurrentSituation,
     Project,
     RiskRating,
 )
@@ -573,7 +573,7 @@ class CaseService:
             project_counts[project_label] = project_counts.get(project_label, 0) + 1
             risk_counts[case.risk_rating] = risk_counts.get(case.risk_rating, 0) + 1
             if case.current_situation:
-                situation_label = CurrentHousingSituation.LABELS.get(case.current_situation, case.current_situation)
+                situation_label = CurrentSituation.LABELS.get(case.current_situation, case.current_situation)
                 situation_counts[situation_label] = situation_counts.get(situation_label, 0) + 1
 
         return {
@@ -807,7 +807,7 @@ class CaseService:
             return "Choose a project from the list."
         if ethnicity and ethnicity not in ETHNICITY_CHOICES:
             return "Choose an ethnicity from the list."
-        if current_situation and current_situation not in CurrentHousingSituation.CHOICES:
+        if current_situation and current_situation not in CurrentSituation.CHOICES:
             return "Choose a current housing situation from the list."
         return None
 

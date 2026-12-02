@@ -4,7 +4,7 @@ details, consent and risk options, addresses and follow-ups."""
 import io
 
 from app.extensions import db
-from app.models.case import Case, CurrentHousingSituation
+from app.models.case import Case, CurrentSituation
 from app.models.case_attachment import CaseAttachment
 from app.models.case_note import CaseNote
 from app.models.follow_up_task import FollowUpTask
@@ -358,7 +358,7 @@ def test_create_form_offers_every_current_housing_situation(client):
     page = client.get("/cases/new").get_data(as_text=True)
 
     assert "Current housing situation" in page
-    for label in CurrentHousingSituation.LABELS.values():
+    for label in CurrentSituation.LABELS.values():
         assert label in page
 
 
@@ -404,3 +404,16 @@ def test_current_housing_situation_can_be_edited_but_not_set_to_an_unknown_value
     assert "Current housing situation" in page
     assert "Reporting Fields" not in page
     assert page.index("Documents") < page.index("Current housing situation")
+
+
+def test_reports_use_the_current_housing_situation_name(client):
+    register(client, "worker@example.org")
+    post_new_case(client, current_situation="temporary_accommodation")
+
+    report = client.get("/reports").get_data(as_text=True)
+    export = client.get("/reports/export.csv").get_data(as_text=True)
+
+    assert "Current housing situation" in report
+    assert "Temporary accommodation" in report
+    assert "temporary_accommodation" not in report
+    assert export.splitlines()[0].endswith(",current_housing_situation")

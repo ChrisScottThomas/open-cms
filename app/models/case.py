@@ -57,7 +57,7 @@ ETHNICITY_CHOICES = [
 ]
 
 
-class CurrentHousingSituation:
+class CurrentSituation:
     ROUGH_SLEEPING = "rough_sleeping"
     TEMPORARY_ACCOMMODATION = "temporary_accommodation"
     HOTEL = "hotel"
@@ -176,8 +176,8 @@ class Case(db.Model):
     )
 
     @property
-    def current_housing_situation_label(self):
-        return CurrentHousingSituation.LABELS.get(self.current_situation, self.current_situation)
+    def current_situation_label(self):
+        return CurrentSituation.LABELS.get(self.current_situation, self.current_situation)
 
     def __repr__(self):
         return f"<Case {self.identifier}>"

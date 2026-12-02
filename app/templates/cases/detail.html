@@ -272,7 +272,7 @@
                 <label class="text-sm font-medium text-gray-700">Current housing situation
                     <select name="current_situation" class="mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 text-sm">
                         <option value="">Not recorded</option>
-                        {% for value, label in current_housing_situations.items() %}
+                        {% for value, label in situation_options.items() %}
                         <option value="{{ value }}" {% if case.current_situation == value %}selected{% endif %}>{{ label }}</option>
                         {% endfor %}
                     </select>
