@@ -256,7 +256,6 @@ class CaseService:
             project=project or None,
             ethnicity=ethnicity or None,
             gender=gender or None,
-            current_gender=case.gender,
         )
         if error:
             return None, error
@@ -798,7 +797,6 @@ class CaseService:
         project: Optional[str] = None,
         ethnicity: Optional[str] = None,
         gender: Optional[str] = None,
-        current_gender: Optional[str] = None,
     ) -> Optional[str]:
         if consent_status and consent_status not in ConsentStatus.CHOICES:
             return "Choose a consent status from the list."
@@ -808,9 +806,7 @@ class CaseService:
             return "Choose a project from the list."
         if ethnicity and ethnicity not in ETHNICITY_CHOICES:
             return "Choose an ethnicity from the list."
-        # Free-text values saved before gender became a list stay valid for
-        # the case that holds them, so editing other fields doesn't fail.
-        if gender and gender not in GENDER_CHOICES and gender != current_gender:
+        if gender and gender not in GENDER_CHOICES:
             return "Choose a gender from the list."
         return None
 

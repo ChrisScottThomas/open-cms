@@ -369,37 +369,18 @@ def test_invalid_gender_update_is_rejected(client):
     assert case.gender == "Female"
 
 
-def test_legacy_free_text_gender_still_displays_and_survives_other_edits(client):
+def test_gender_cannot_be_swapped_for_free_text_value(client):
     register(client, "worker@example.org")
     post_new_case(client)
     case = Case.query.one()
-    case.gender = "Man"
-    db.session.commit()
-
-    page = client.get(f"/cases/{case.id}").get_data(as_text=True)
-    gender = page.split('name="gender"')[1].split("</select>")[0]
-    assert 'value="Man" selected' in gender
-
-    response = edit_case(client, case, gender="Man", project="settled")
-    db.session.refresh(case)
-
-    assert response.status_code == 200
-    assert case.gender == "Man"
-    assert case.project == "settled"
-
-
-def test_a_legacy_gender_cannot_be_swapped_for_another_free_text_value(client):
-    register(client, "worker@example.org")
-    post_new_case(client)
-    case = Case.query.one()
-    case.gender = "Man"
+    case.gender = "Male"
     db.session.commit()
 
     response = edit_case(client, case, gender="Dude")
     db.session.refresh(case)
 
     assert response.status_code == 400
-    assert case.gender == "Man"
+    assert case.gender == "Male"
 
 
 def test_key_worker_can_be_reallocated_and_is_audited(client):
