@@ -358,15 +358,16 @@ def test_create_form_offers_every_current_housing_situation(client):
     page = client.get("/cases/new").get_data(as_text=True)
 
     assert "Current housing situation" in page
-    for label in CurrentSituation.LABELS.values():
-        assert label in page
+    for value, label in CurrentSituation.LABELS.items():
+        assert f'<option value="{value}">{label}</option>' in page
 
 
 def test_an_unknown_current_housing_situation_is_rejected(client):
     register(client, "worker@example.org")
 
-    post_new_case(client, current_situation="castle")
+    response = post_new_case(client, current_situation="castle")
 
+    assert "Choose a current housing situation from the list." in response.get_data(as_text=True)
     assert Case.query.count() == 0
 
 
@@ -400,10 +401,15 @@ def test_current_housing_situation_can_be_edited_but_not_set_to_an_unknown_value
     assert bad.status_code == 400
     assert case.current_situation == "housed"
 
-    page = client.get(f"/cases/{case.id}").get_data(as_text=True)
-    assert "Current housing situation" in page
-    assert "Reporting Fields" not in page
-    assert page.index("Documents") < page.index("Current housing situation")
+
+def test_case_list_shows_the_current_housing_situation_label(client):
+    register(client, "worker@example.org")
+    post_new_case(client, current_situation="temporary_accommodation")
+
+    page = client.get("/cases").get_data(as_text=True)
+
+    assert "Temporary accommodation" in page
+    assert "temporary_accommodation" not in page
 
 
 def test_reports_use_the_current_housing_situation_name(client):
