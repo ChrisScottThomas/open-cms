@@ -4,7 +4,7 @@ details, consent and risk options, addresses and follow-ups."""
 import io
 
 from app.extensions import db
-from app.models.case import Case
+from app.models.case import Case, CurrentHousingSituation
 from app.models.case_attachment import CaseAttachment
 from app.models.case_note import CaseNote
 from app.models.follow_up_task import FollowUpTask
@@ -347,3 +347,60 @@ def test_reports_count_by_project(client):
 
     assert "Project" in page
     assert "Case status" not in page
+
+
+# --- current housing situation ---------------------------------------------
+
+
+def test_create_form_offers_every_current_housing_situation(client):
+    register(client, "worker@example.org")
+
+    page = client.get("/cases/new").get_data(as_text=True)
+
+    assert "Current housing situation" in page
+    for label in CurrentHousingSituation.LABELS.values():
+        assert label in page
+
+
+def test_an_unknown_current_housing_situation_is_rejected(client):
+    register(client, "worker@example.org")
+
+    post_new_case(client, current_situation="castle")
+
+    assert Case.query.count() == 0
+
+
+def test_a_valid_current_housing_situation_is_saved(client):
+    register(client, "worker@example.org")
+
+    post_new_case(client, current_situation="hotel")
+
+    assert Case.query.one().current_situation == "hotel"
+
+
+def test_current_housing_situation_can_be_edited_but_not_set_to_an_unknown_value(client):
+    register(client, "worker@example.org")
+    post_new_case(client)
+    case = Case.query.one()
+    token = csrf_token(client, f"/cases/{case.id}")
+
+    ok = client.post(
+        f"/cases/{case.id}/edit",
+        json={"current_situation": "housed"},
+        headers={"X-CSRFToken": token},
+    )
+    bad = client.post(
+        f"/cases/{case.id}/edit",
+        json={"current_situation": "castle"},
+        headers={"X-CSRFToken": token},
+    )
+    db.session.refresh(case)
+
+    assert ok.status_code == 200
+    assert bad.status_code == 400
+    assert case.current_situation == "housed"
+
+    page = client.get(f"/cases/{case.id}").get_data(as_text=True)
+    assert "Current housing situation" in page
+    assert "Reporting Fields" not in page
+    assert page.index("Documents") < page.index("Current housing situation")
