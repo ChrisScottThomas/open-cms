@@ -375,7 +375,7 @@ DEMO_CASE_DEFINITIONS = [
                 "days_ago": 5,
                 "note": "<p>Provided sandwich and sleeping bag.</p>",
                 "outcome": "No contact details shared.",
-                "tags": [LegacyInteractionTagType.FOOD_DRINK, LegacyInteractionTagType.REFERRAL_FORM_COMPLETED],
+                "tags": [LegacyInteractionTagType.FOOD_DRINK, LegacyInteractionTagType.SLEEPING_BAG],
             },
         ],
         "follow_ups": [
