@@ -14,6 +14,7 @@ class CaseCategory:
 
 class Project:
     CORE = "core"
+    # (TODO 2026-12-03 sarah: split settled into settled - hotels, settled - temp accomodation)
     SETTLED = "settled"
     EU = "eu"
 
