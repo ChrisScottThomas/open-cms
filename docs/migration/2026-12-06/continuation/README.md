@@ -106,8 +106,11 @@ and a fresh full suite (324 tests) after its assertion update.
 
 The root continuation changes passed 21 documentation checks. An earlier full
 run reached 323 passes and one broken-link failure while this record was still
-being written; the completed links pass the focused check. Final root verification
-is recorded below. No type checker is configured. `uv` panicked under the macOS
+being written; the completed links pass the focused check. Final root verification passed: `uv run pytest -q` reported **324 passed**,
+with three existing SQLAlchemy warnings (60.81 seconds). `uv run ruff check .`,
+`uv run ruff format --check .`, `uv lock --check` and the full
+`uv run pre-commit run --all-files` hooks passed. The hooks normalised trailing
+whitespace in the retained failure output before the successful rerun. No type checker is configured. `uv` panicked under the macOS
 sandbox; the required checks run with normal macOS access instead.
 
 [Recovery verification](recovery.json) records the durable local bundle checksum.
@@ -127,3 +130,18 @@ not establish acceptance-criteria completion.
 AI assistance: Codex refreshed evidence, retained Git history, resolved migration
 conflicts, prepared attributed publication text, ran local checks and recorded
 Chris's cutover decision. The contributor remains responsible for review.
+
+## Independent review
+
+Fixed point: merged PR #40, `ef0c9151ce24458cc74b7e6f8d1a2cb7dc9c7254`.
+The Standards and Spec reviewers inspected both this continuation and its thirteen
+prepared branches independently. Standards found two handover issues: trailing
+whitespace in the retained failure output, and the missing final root check result.
+Both are corrected above. No migration-introduced runtime/security defect or
+additional code-smell finding was reported. Spec reported no actionable findings
+within this preparation slice. Publication, source notices, phone layout and remote
+checks remain pending requirements, not completed migration outcomes.
+
+Both reviewers verified the original-head/baseline ancestry and publication-head
+consistency. The Spec reviewer independently verified the bundle checksum and
+`git bundle verify`. They did not rerun the application suites or browser checks.

@@ -11,7 +11,7 @@ demo_cases = [<Case DEMO-OUTREACH-001>, <Case DEMO-CLIENT-002>, <Case DEMO-UNKNO
     def test_demo_cases_cover_every_project_and_have_a_key_worker(demo_cases):
 >       assert {case.project for case in demo_cases} == set(Project.CHOICES)
 E       AssertionError: assert {'core', 'eu', 'settled'} == {'core', 'eu'...accomodation'}
-E         
+E
 E         Extra items in the right set:
 E         'settled-hotels'
 E         'settled-temp-accomodation'
@@ -25,12 +25,12 @@ demo_cases = [<[DetachedInstanceError('Instance <Case at 0x10f08ccd0> is not bou
 
     def test_reset_reseeds_demo_data_in_the_new_shape(app, demo_cases):
         reset_demo_data(app.config)
-    
+
         reseeded = Case.query.filter(Case.identifier.like("DEMO-%")).all()
         assert len(reseeded) == 10
 >       assert {case.project for case in reseeded} == set(Project.CHOICES)
 E       AssertionError: assert {'core', 'eu', 'settled'} == {'core', 'eu'...accomodation'}
-E         
+E
 E         Extra items in the right set:
 E         'settled-hotels'
 E         'settled-temp-accomodation'

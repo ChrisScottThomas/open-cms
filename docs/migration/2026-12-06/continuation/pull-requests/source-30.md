@@ -4,7 +4,7 @@ Migrates [source PR #30](https://github.com/enkaypeter/quick-capture/pull/30) by
 
 The original commits and authorship are ancestors of this branch, together with destination baseline `ef0c9151ce24458cc74b7e6f8d1a2cb7dc9c7254`. Migration fixes are separate commits. Original discussions, screenshots and AI disclosures remain at the source link. This replacement preserves the original draft flag (true).
 
-The original draft contained a Python indentation error and removed regression tests. The migration fixes the indentation, retains the destination tests, and updates the home-screen assertion and worker guide for the intended My cases layout. Assignment/archive coverage remains for the feature author to complete.
+The original draft contained a Python indentation error and removed regression tests. The migration fixes the indentation, retains the destination tests, and updates the home-screen assertion and worker guide for the intended My cases layout. Assignment/archive coverage remains for the feature author to complete. The [source maintainer’s readiness question](https://github.com/enkaypeter/quick-capture/pull/30#issuecomment-6943745433) remains historical context; the author’s draft flag is retained.
 
 ```text
 original source commits + destination baseline -> reconciliation commit(s)
