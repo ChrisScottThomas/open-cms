@@ -2,15 +2,17 @@
 
 Tracking [issue #39](https://github.com/Mastek4Good/open-cms/issues/39).
 
-Status: contribution migration in progress after merged PR #40. Destination
-main now contains the reconciled baseline. Source main and the running demo
-have not been changed by this work. Source PRs remain open. The
-[continuation record](2026-12-06/continuation/README.md) tracks prepared
-replacements, validation and the contributor’s cutover decision.
+Status: approved destination publication complete after merged PR #40. Thirteen
+replacement PRs retain the original contributions and four draft flags. The
+[migration-record PR #55](https://github.com/Mastek4Good/open-cms/pull/55) awaits
+normal review and merge. Source notices and remaining verification work keep
+[issue #39](https://github.com/Mastek4Good/open-cms/issues/39) open.
 
-The [6 December rehearsal evidence](2026-12-06/README.md) contains the issue and
-PR ledger, checks and recovery result. Its [machine-readable mapping](2026-12-06/rehearsal/mapping.json)
-retains exact heads and conflict previews; the inventory holds original discussions.
+Use the [published mapping](2026-12-06/continuation/publication.json) and
+[continuation record](2026-12-06/continuation/README.md) for current issue/PR
+URLs, claims, results and limitations. The [earlier rehearsal evidence](2026-12-06/README.md)
+and [initial mapping](2026-12-06/rehearsal/mapping.json) remain historical records;
+their null replacement fields describe preparation before publication.
 
 ## Repository and guidance decisions
 
@@ -70,7 +72,8 @@ so compare main/branch/PR heads again before executing changes.
 
 Consult the mapping before any GitHub write. Reuse matched SOTS issues; never
 create a duplicate because a destination issue is closed. Leave parked issues
-closed during rehearsal. Summarise claims with author names and source links;
+closed during rehearsal. The approved publication has now reconciled their states.
+Summarise claims with author names and source links;
 copied comments and reviews are historical evidence, not native approvals.
 Verify assignee access before assigning an account. Preserve existing labels
 and assess each of the five triage labels from evidence; `ready-for-agent` on

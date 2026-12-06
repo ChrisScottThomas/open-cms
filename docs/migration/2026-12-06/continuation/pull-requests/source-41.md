@@ -17,7 +17,7 @@ original source commits + destination baseline -> reconciliation commit(s)
 
 `.venv/bin/python -m pytest -q`: **325 passed, 3 warnings in 60.98s (0:01:00)**. Ruff lint and formatting checks pass. `pyproject.toml` and `uv.lock` match the validated destination baseline exactly (`uv lock --check` passed there).
 
-The existing service tests use fictional data. This draft adds no UI; no phone-layout result is claimed. Remote CI, Docker, CodeQL, dependency audit and full-history secret scanning remain unverified here. Existing source checks and approvals are historical and do not approve this combination.
+The existing service tests use fictional data. This draft adds no UI; no phone-layout result is claimed. At local preparation, remote CI/security checks had not run; their fresh results are recorded below. Docker remains unverified. Existing source checks and approvals are historical and do not approve this combination.
 
 ## Review notes
 
@@ -39,3 +39,13 @@ This is an individually migrated contribution. Review against the destination ba
 ## AI assistance
 
 Codex retained original Git history, resolved migration conflicts, adapted formatting/type annotations to destination conventions, ran local checks and prepared this attributed replacement. The contributor remains responsible for reviewing agent-generated work.
+
+<!-- issue-39-publication-verification -->
+
+## Destination publication verification
+
+Published as [destination PR #52](https://github.com/Mastek4Good/open-cms/pull/52) from Chris’s fork against upstream `main`. Exact head `3bd204495a131fbfa0b95ff17a112788087e7bdb` and original draft state were verified; original source head and merged baseline remain ancestors.
+
+Fresh destination checks: **all nine checks succeeded**, including tests, lockfile, lint/format, PR title, CodeQL, dependency audit and full-history secret scanning.
+
+The dependency-audit job remains report-only by existing configuration. Current CI contains no Docker job, so this is not Docker verification. A 375px visual check remains unrun for UI changes. [Migration record PR #55](https://github.com/Mastek4Good/open-cms/pull/55) records mappings, checks and outstanding source-side notices.

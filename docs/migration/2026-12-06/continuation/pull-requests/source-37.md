@@ -17,7 +17,7 @@ original source commits + destination baseline -> reconciliation commit(s)
 
 `.venv/bin/python -m pytest -q`: **324 passed, 3 warnings in 59.11s**. Ruff lint and formatting checks pass. `pyproject.toml` and `uv.lock` match the validated destination baseline exactly (`uv lock --check` passed there).
 
-Documentation only; no runtime or UI change, so a phone-width check is not applicable. Remote CI, Docker, CodeQL, dependency audit and full-history secret scanning remain unverified here. Existing source checks and approvals are historical and do not approve this combination.
+Documentation only; no runtime or UI change, so a phone-width check is not applicable. At local preparation, remote CI/security checks had not run; their fresh results are recorded below. Docker remains unverified. Existing source checks and approvals are historical and do not approve this combination.
 
 ## Review notes
 
@@ -39,3 +39,13 @@ This is an individually migrated contribution. Review against the destination ba
 ## AI assistance
 
 Codex retained original Git history, resolved migration conflicts, adapted formatting/type annotations to destination conventions, ran local checks and prepared this attributed replacement. The contributor remains responsible for reviewing agent-generated work.
+
+<!-- issue-39-publication-verification -->
+
+## Destination publication verification
+
+Published as [destination PR #48](https://github.com/Mastek4Good/open-cms/pull/48) from Chris’s fork against upstream `main`. Exact head `5a60075cf8cd8fdba547eea6e88dfd20ed1e5f86` and original draft state were verified; original source head and merged baseline remain ancestors.
+
+Fresh destination checks: **all nine checks succeeded**, including tests, lockfile, lint/format, PR title, CodeQL, dependency audit and full-history secret scanning.
+
+The dependency-audit job remains report-only by existing configuration. Current CI contains no Docker job, so this is not Docker verification. A 375px visual check remains unrun for UI changes. [Migration record PR #55](https://github.com/Mastek4Good/open-cms/pull/55) records mappings, checks and outstanding source-side notices.

@@ -48,8 +48,10 @@ Please refer to `docs/architecture.md` for the full system architecture.
 ## Contributing
 
 Coding assistants follow [AGENTS.md](AGENTS.md). The
-[migration record](docs/migration/README.md) tracks rehearsal progress and
-cutover conditions. Preparation does not change the demo deployment.
+[migration record](docs/migration/README.md) maps existing contributions and
+records the development cutover. The demo URL is changing; a temporary delivery
+gap is accepted under [ADR-012](docs/adrs/012-development-migration.md). No new
+demo URL or deployed revision has been verified.
 
 Pick up an [open issue](https://github.com/Mastek4Good/open-cms/issues) and see [CONTRIBUTING.md](CONTRIBUTING.md) for how to fork the repo and raise a pull request, and [docs/development.md](docs/development.md) for the dependency, linting and CI workflow.
 

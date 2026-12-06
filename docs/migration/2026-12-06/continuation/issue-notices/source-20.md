@@ -5,3 +5,7 @@ Existing source claims: [adam-s-brown](https://github.com/enkaypeter/quick-captu
 The source requirement remains open. Reopening this destination issue restores its tracker state; it does not mark the feature delivered or ready for an agent. Existing labels and assignees are retained.
 
 Source discussions and reviews remain historical records. No native approval or contributor assignment is transferred by this note.
+
+Migrated contribution: [replacement PR #44](https://github.com/Mastek4Good/open-cms/pull/44). Review the replacement for current checks and dependencies.
+
+<!-- issue-39-source-issue-20 -->

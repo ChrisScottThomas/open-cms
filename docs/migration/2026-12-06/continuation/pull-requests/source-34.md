@@ -17,7 +17,7 @@ original source commits + destination baseline -> reconciliation commit(s)
 
 `.venv/bin/python -m pytest -q`: **332 passed, 3 warnings in 62.34s (0:01:02)**. Ruff lint and formatting checks pass. `pyproject.toml` and `uv.lock` match the validated destination baseline exactly (`uv lock --check` passed there).
 
-The existing route/service tests use fictional data. Rendered public and authenticated pages load with fictional seeded cases. A fresh 375px visual check remains unrun because browser access was unavailable/not approved. Remote CI, Docker, CodeQL, dependency audit and full-history secret scanning remain unverified here. Existing source checks and approvals are historical and do not approve this combination.
+The existing route/service tests use fictional data. Rendered public and authenticated pages load with fictional seeded cases. A fresh 375px visual check remains unrun because browser access was unavailable/not approved. At local preparation, remote CI/security checks had not run; their fresh results are recorded below. Docker remains unverified. Existing source checks and approvals are historical and do not approve this combination.
 
 ## Review notes
 
@@ -39,3 +39,13 @@ This is an individually migrated contribution. Review against the destination ba
 ## AI assistance
 
 Codex retained original Git history, resolved migration conflicts, adapted formatting/type annotations to destination conventions, ran local checks and prepared this attributed replacement. The contributor remains responsible for reviewing agent-generated work.
+
+<!-- issue-39-publication-verification -->
+
+## Destination publication verification
+
+Published as [destination PR #46](https://github.com/Mastek4Good/open-cms/pull/46) from Chris’s fork against upstream `main`. Exact head `0fde28110772b10cd3ddc5f115b529c40de71794` and original draft state were verified; original source head and merged baseline remain ancestors.
+
+Fresh destination checks: **all nine checks succeeded**, including tests, lockfile, lint/format, PR title, CodeQL, dependency audit and full-history secret scanning.
+
+The dependency-audit job remains report-only by existing configuration. Current CI contains no Docker job, so this is not Docker verification. A 375px visual check remains unrun for UI changes. [Migration record PR #55](https://github.com/Mastek4Good/open-cms/pull/55) records mappings, checks and outstanding source-side notices.
