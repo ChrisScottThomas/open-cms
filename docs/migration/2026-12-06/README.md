@@ -108,13 +108,40 @@ bundle to operator-retained storage before execution; `/tmp` is not durable.
 - Documentation link checks after guidance integration: 21 passed.
 - Full suite on the reconciled guidance baseline: 319 passed in 54.62 seconds;
   three existing SQLAlchemy `Query.get()` deprecation warnings.
+- Final full suite after review fixes: 324 passed in 56.16 seconds, with the same
+  three warnings. Five migration CLI integration tests cover paginated metadata,
+  draft heads, missing requirements, capture overwrite refusal, incomplete
+  evidence, duplicate SOTS matches and recovery-ref drift using fictional metadata
+  and disposable Git repositories.
 - `ruff check .` and `ruff format --check .`: passed.
 - `uv lock --check` and `git diff --check`: passed.
+- Repository hygiene hooks passed after fixing whitespace in the attributed
+  SOTS-26 draft. Hooks on the subsequent review fixes also passed.
 - No type checker is configured, deliberately, under destination ADR-010.
 - No runtime or worker UI changes: 375px UI verification is not applicable to
   this guidance/inventory slice. It remains required for feature reconciliation.
 - Docker, CodeQL, dependency audit, secret scanning, remote CI and host checks
   have not been run here. Do not carry source check claims forward as new checks.
+
+## Review
+
+Fixed point: `76bb9406a698e8ff2bca83f6967f6231999bd130`.
+
+### Standards
+
+The first review found missing automated safeguard coverage and duplicated GitHub
+subprocess setup. Commit `63cd8b4` adds CLI integration checks and a shared
+pagination transport. The follow-up review reported no remaining findings.
+
+### Spec
+
+No defects or scope creep found within this reviewable preparation slice. The
+review confirmed retained history/authorship, destination conventions and ADR
+provenance. Active replacements, claims, publication and cutover remain pending
+requirements of #39, rather than delivered outcomes of this baseline.
+
+Final review totals: zero unresolved Standards findings; zero Spec defects in
+this slice. The full migration remains incomplete.
 
 ## Remaining execution gates
 
