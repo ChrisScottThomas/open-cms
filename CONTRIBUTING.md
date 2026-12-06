@@ -44,7 +44,9 @@ development setup is not a production deployment.
 ## Pick up and hand over work
 
 Use the [destination tracker](https://github.com/Mastek4Good/open-cms/issues).
-During rehearsal, SOTS issues are deliberately parked closed with `needs-triage`.
+The [migration record](docs/migration/README.md) maps existing requirements,
+contributor claims and replacement PRs. Check it before starting work. Reopened
+SOTS issues retain `needs-triage`; delivered CI and guidance issues remain closed.
 An open issue is not automatically `ready-for-agent`: scope, dependencies and
 human decisions must support that label. Preserve other labels when triaging.
 
@@ -76,11 +78,11 @@ important distinction is the repository each remote points to.
 
 Push your branch to **your fork** and open a PR against **`main` on
 `Mastek4Good/open-cms`**. Do not rely on being able to create an upstream
-branch. This is the destination contribution workflow. During the
-[migration rehearsal](docs/migration/README.md), existing source work continues
-until the agreed cutover. Check the mapping before opening a replacement issue
-or PR. [ADR-011](docs/adrs/011-repository-and-deployment-continuity.md) records
-the continuity constraint; ADR-012 proposes the cutover conditions.
+branch. Development now uses this destination under
+[ADR-012](docs/adrs/012-development-migration.md), with a temporary demo delivery
+gap. Check the [migration mapping](docs/migration/README.md) before opening a
+replacement issue or PR. Original source discussions remain available; source
+redirects and closures require an authorised source maintainer.
 
 Use Conventional Commits for commits and PR titles, such as `fix: preserve the follow-up date`.
 Keep each PR to one issue or one coherent outcome. Aim for about 400 changed
