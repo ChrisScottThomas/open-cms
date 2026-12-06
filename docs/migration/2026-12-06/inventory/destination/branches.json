@@ -1,0 +1,87 @@
+[
+  {
+    "name": "dependabot/uv/python-deps-94860f5508",
+    "commit": {
+      "sha": "f27a36b77cc24c16158237a1c223994eb42f5de5",
+      "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/f27a36b77cc24c16158237a1c223994eb42f5de5"
+    },
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/dependabot/uv/python-deps-94860f5508/protection"
+  },
+  {
+    "name": "feat/accessibility-scanning",
+    "commit": {
+      "sha": "14b8bf097b030e5bb15481287165a5c2604736d3",
+      "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/14b8bf097b030e5bb15481287165a5c2604736d3"
+    },
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/feat/accessibility-scanning/protection"
+  },
+  {
+    "name": "fix/note-content-redos",
+    "commit": {
+      "sha": "e9f9b4f2b15b990f8287ed2f27d2a7c8bf85e5a9",
+      "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/e9f9b4f2b15b990f8287ed2f27d2a7c8bf85e5a9"
+    },
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/fix/note-content-redos/protection"
+  },
+  {
+    "name": "fix/transcribe-audio-extension",
+    "commit": {
+      "sha": "cbb0b128579331da0b94093601f7cee8c8ddd55d",
+      "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/cbb0b128579331da0b94093601f7cee8c8ddd55d"
+    },
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/fix/transcribe-audio-extension/protection"
+  },
+  {
+    "name": "main",
+    "commit": {
+      "sha": "76bb9406a698e8ff2bca83f6967f6231999bd130",
+      "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/76bb9406a698e8ff2bca83f6967f6231999bd130"
+    },
+    "protected": true,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/main/protection"
+  }
+]

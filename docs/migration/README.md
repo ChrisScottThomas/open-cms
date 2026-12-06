@@ -6,6 +6,10 @@ Status: rehearsal in progress. Neither repository's main branch nor the live
 demo has been changed. Active source PRs remain open; replacements are not yet
 verified. This record does not announce a completed migration.
 
+The [6 December rehearsal evidence](2026-12-06/README.md) contains the issue and
+PR ledger, checks and recovery result. Its [machine-readable mapping](2026-12-06/rehearsal/mapping.json)
+retains exact heads and conflict previews; the inventory holds original discussions.
+
 ## Repository and guidance decisions
 
 Source: <https://github.com/enkaypeter/quick-capture>.

@@ -1,0 +1,936 @@
+{
+  "inventory": {
+    "started_at": "2026-12-06T13:33:56.761308+00:00",
+    "repositories": {
+      "source": "enkaypeter/quick-capture",
+      "destination": "Mastek4Good/open-cms"
+    },
+    "completed_at": "2026-12-06T13:37:55.145406+00:00"
+  },
+  "baseline": "188cf9d09b2e44182403f41f2d49c6a2f70e0ac8",
+  "issues": [
+    {
+      "sots": 7,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/10",
+      "source_state": "open",
+      "title": "SOTS-07: Archived cases page and an Unarchive button",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/10",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 8,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/11",
+      "source_state": "open",
+      "title": "SOTS-08: Split “Settled” into Settled – Hotels and Settled – Temp accommodation",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/11",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/11#issuecomment-7356249636"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 9,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/12",
+      "source_state": "open",
+      "title": "SOTS-09: Rename to “Current housing situation” and define its options once",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/12",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/12#issuecomment-7354202452"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 10,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/13",
+      "source_state": "open",
+      "title": "SOTS-10: Keep a history of housing situation changes",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/13",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/13#issuecomment-7355980973"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 11,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/14",
+      "source_state": "open",
+      "title": "SOTS-11: Show the housing history on the case page",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/14",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 12,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/15",
+      "source_state": "open",
+      "title": "SOTS-12: Merge the “Legacy notes” box into Recent history",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/15",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/15#issuecomment-7354204753"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 13,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/16",
+      "source_state": "open",
+      "title": "SOTS-13: Let a worker edit their own case note for 3 days (server side)",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/16",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/16#issuecomment-7354072131"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 14,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/17",
+      "source_state": "open",
+      "title": "SOTS-14: Edit button on your own recent case notes",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/17",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 15,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/18",
+      "source_state": "open",
+      "title": "SOTS-15: Make gender a dropdown",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/18",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/18#issuecomment-7353987316"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 16,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/19",
+      "source_state": "open",
+      "title": "SOTS-16: Clearer sign-up and sign-in on the landing page",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/19",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/19#issuecomment-7354108550"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 17,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/20",
+      "source_state": "open",
+      "title": "SOTS-17: Replace the tick boxes with Clair's top eight",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/20",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/20#issuecomment-7354037223"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 18,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/21",
+      "source_state": "open",
+      "title": "SOTS-18: A “More support” list for the rest of the monthly report",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/21",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 19,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/22",
+      "source_state": "open",
+      "title": "SOTS-19: Record outcomes as choices, not only free text",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/22",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/22#issuecomment-7354872268"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 20,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/23",
+      "source_state": "open",
+      "title": "SOTS-20: Pick a date range on the reports page",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/23",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/23#issuecomment-7356570795"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 21,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/24",
+      "source_state": "open",
+      "title": "SOTS-21: Headline numbers: people supported and new people, by gender",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/24",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 22,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/25",
+      "source_state": "open",
+      "title": "SOTS-22: Headline numbers: temporary accommodation and permanently housed",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/25",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 23,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/26",
+      "source_state": "open",
+      "title": "SOTS-23: Headline numbers: initial assessments, monthly and rolling",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/26",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 24,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/27",
+      "source_state": "open",
+      "title": "SOTS-24: Monthly outreach stats page in Clair's format",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/27",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 25,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/28",
+      "source_state": "open",
+      "title": "SOTS-25: A “Send feedback” button for testers",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/28",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 26,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/35",
+      "source_state": "open",
+      "title": "SOTS 26: Prevent browser autofill and autocomplete suggestions on personal data fields",
+      "destination": null,
+      "destination_state": null,
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/35#issuecomment-7374944309",
+        "https://github.com/enkaypeter/quick-capture/issues/35#issuecomment-7392668053"
+      ],
+      "disposition": "create with attribution"
+    },
+    {
+      "sots": 1,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/4",
+      "source_state": "open",
+      "title": "SOTS-01: Run the test suite on every pull request",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/4",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/4#issuecomment-6639447706"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 2,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/5",
+      "source_state": "open",
+      "title": "SOTS-02: Add CONTRIBUTING.md and a pull request template",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/5",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/5#issuecomment-7356178372"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 3,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/6",
+      "source_state": "open",
+      "title": "SOTS-03: Show “My cases” as a list of names on the home screen",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/6",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/6#issuecomment-6639219638"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 4,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/7",
+      "source_state": "open",
+      "title": "SOTS-04: Filter “All active cases” by key worker",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/7",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/7#issuecomment-7354745265"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 5,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/8",
+      "source_state": "open",
+      "title": "SOTS-05: Add a search bar to every case list page",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/8",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [
+        "https://github.com/enkaypeter/quick-capture/issues/8#issuecomment-7354191823"
+      ],
+      "disposition": "reuse; reconcile at cutover"
+    },
+    {
+      "sots": 6,
+      "source": "https://github.com/enkaypeter/quick-capture/issues/9",
+      "source_state": "open",
+      "title": "SOTS-06: “Cases to review” means no activity for two weeks",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/9",
+      "destination_state": "closed",
+      "body_identical": false,
+      "discussion_links": [],
+      "disposition": "reuse; reconcile at cutover"
+    }
+  ],
+  "pulls": [
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/1",
+      "repository": "source",
+      "state": "closed",
+      "merged_at": "2026-09-09T17:59:01Z",
+      "draft": false,
+      "title": "Close the eleven pre-production security blockers",
+      "original_head": "709b62a1674b7b9d6d3d0e5ab62ac3615b3ee518",
+      "original_branch": "ChrisScottThomas:codex/sots-viable-mvp-priority-plan",
+      "original_base": "471a53c1122f769d4118f3763c470b621bf41d23",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/1",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/2",
+      "repository": "source",
+      "state": "closed",
+      "merged_at": "2026-09-11T14:32:30Z",
+      "draft": false,
+      "title": "feat: shared demo login with any-code MFA and nightly data reset",
+      "original_head": "901504a29609dbd208ca5e13313bd16a9e4ff919",
+      "original_branch": "ChrisScottThomas:claude/demo-account-2fa-data-688ce1",
+      "original_base": "f1c531dc4c90a71e394f744257d52c3e69adb15c",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/2",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/29",
+      "repository": "source",
+      "state": "closed",
+      "merged_at": "2026-11-17T19:06:28Z",
+      "draft": false,
+      "title": "ci: test suite github workflow",
+      "original_head": "fc1be7b4153a76c2aa907fac296a8a89adf38923",
+      "original_branch": "antgobar:agb/sots-01/run-test-suite-on-pr",
+      "original_base": "330d11046a684f1fd260dc68e623d1b2b9d7514e",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/29",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/3",
+      "repository": "source",
+      "state": "closed",
+      "merged_at": "2026-09-30T11:22:57Z",
+      "draft": false,
+      "title": "Client feedback: Outreach Case Management UI updates",
+      "original_head": "72769ba684444c954891d31555c2e9f969d3808a",
+      "original_branch": "ChrisScottThomas:claude/outreach-case-management-ui-bc8c7c",
+      "original_base": "4fb330264696377230c78fa57c038671f2b137f7",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/3",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/30",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": true,
+      "title": "Show “My cases”",
+      "original_head": "29bc8fcd919ff35192e8af8504ec42f3dc000d8c",
+      "original_branch": "Shekhina01:sots-03-my-cases",
+      "original_base": "330d11046a684f1fd260dc68e623d1b2b9d7514e",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/30",
+      "replacement": null,
+      "preview": {
+        "clean": false,
+        "output": "cedf69f6b5f5cd9e511ce9bbd3751ae9c186491b\n100644 14b84803d61c4047159df8d14bc2c617f82c5f8b 1\ttests/test_client_feedback.py\n100644 e63a0815595d30004cce121e35dd4fba8eadd286 2\ttests/test_client_feedback.py\n100644 e5489cba4182039649fc4c4cf2a1766ac56aed01 3\ttests/test_client_feedback.py\n\nAuto-merging app/repositories/case_repository.py\nAuto-merging app/services/case_service.py\nAuto-merging app/views/cases.py\nAuto-merging tests/test_client_feedback.py\nCONFLICT (content): Merge conflict in tests/test_client_feedback.py\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/31",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": false,
+      "title": "feat: Clearer sign-up and sign-in on the landing page (SOTS-16)",
+      "original_head": "f81b8c091a8da2737e656110585e777b6c989777",
+      "original_branch": "arjan07:sots-16-sign-in-sign-up",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/31",
+      "replacement": null,
+      "preview": {
+        "clean": true,
+        "output": "0698c24b37f5588d807a5efef00aab31aaa19b09\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/32",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": false,
+      "title": "feat: Replace the quick tags with new options",
+      "original_head": "ca79e76651fea2f89c26868e493fba0c04c2d054",
+      "original_branch": "adam-s-brown:sots-17-tag-options",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/32",
+      "replacement": null,
+      "preview": {
+        "clean": true,
+        "output": "17bf0215f36fe8a07c771b9b5ff6eb1f7f0706d2\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/33",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": false,
+      "title": "SOTS-08: Rename to “Current housing situation” and define its options once",
+      "original_head": "984190466ba5906c599e8e34cb936c6d607c3e60",
+      "original_branch": "kbraszkiewicz:feat/current-housing-situation",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/33",
+      "replacement": null,
+      "preview": {
+        "clean": false,
+        "output": "6ba92bfdcc3b3a392f0a4d3ae31d5acad48534b6\n100644 8c125babd1b79d358a765e72457755d34486e082 1\tapp/services/case_service.py\n100644 48a87f9cb305ed73c7e9a8ae0f43d2132ab2555c 2\tapp/services/case_service.py\n100644 849c80a04c9cba6f486424a0a6dcab04a3a3c13e 3\tapp/services/case_service.py\n100644 99362cddeccb5099a362f38ddb5b31b2e12714fc 1\tapp/views/cases.py\n100644 46e64071c8e823cb700a71c66cb0f268a0ac7d1b 2\tapp/views/cases.py\n100644 91ceda41cfeb04063fd2f774c9c377f7e5680e9c 3\tapp/views/cases.py\n\nAuto-merging README.md\nAuto-merging app/models/case.py\nAuto-merging app/services/case_service.py\nCONFLICT (content): Merge conflict in app/services/case_service.py\nAuto-merging app/views/cases.py\nCONFLICT (content): Merge conflict in app/views/cases.py\nAuto-merging tests/test_client_feedback.py\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/34",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": false,
+      "title": "feat: add search bar to active cases and cases to review pages (SOTS-05)",
+      "original_head": "b11673e02116558d1db0f50b657075284c7a3e33",
+      "original_branch": "Icarus828:feature/SOTS-05-search-bar-case-list",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/34",
+      "replacement": null,
+      "preview": {
+        "clean": false,
+        "output": "747291972555574cdce7acda0099624115de05f5\n100644 05f8a40bb17fcae1c41009439f59c77f54cd3f71 1\tapp/repositories/case_repository.py\n100644 1e52f05bff39109695eb9007861c28977af1ef35 2\tapp/repositories/case_repository.py\n100644 0eb075629d6b1b0cec9dfdab91fd1db30f5ae18f 3\tapp/repositories/case_repository.py\n\nAuto-merging app/repositories/case_repository.py\nCONFLICT (content): Merge conflict in app/repositories/case_repository.py\nAuto-merging app/services/case_service.py\nAuto-merging app/views/cases.py\nAuto-merging docs/status.md\nAuto-merging tests/test_access_logging.py\nAuto-merging tests/test_client_feedback.py\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/36",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": true,
+      "title": "feat: filter active cases by key worker (SOTS-04)",
+      "original_head": "2af0de655c7b324d08af6222a164232762db47a1",
+      "original_branch": "prathameshmhatre:sots-04-key-worker-filter",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/36",
+      "replacement": null,
+      "preview": {
+        "clean": false,
+        "output": "22b44492346cda5d03708e1d34055fc940e9d40b\n100644 05f8a40bb17fcae1c41009439f59c77f54cd3f71 1\tapp/repositories/case_repository.py\n100644 1e52f05bff39109695eb9007861c28977af1ef35 2\tapp/repositories/case_repository.py\n100644 e3a6476916f6e806aef64544648a1e81f39efd12 3\tapp/repositories/case_repository.py\n\nAuto-merging app/repositories/case_repository.py\nCONFLICT (content): Merge conflict in app/repositories/case_repository.py\nAuto-merging app/services/case_service.py\nAuto-merging app/views/cases.py\nAuto-merging tests/test_client_feedback.py\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/37",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": false,
+      "title": "docs: Add contribution documentation (SOTS-02)",
+      "original_head": "e9fdf310dcc0957d487d0618243db0fdf7e158a7",
+      "original_branch": "arjan07:sots-02-contribution-docs",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/37",
+      "replacement": null,
+      "preview": {
+        "clean": false,
+        "output": "d489e7c0c84bf3141e83677813ec9648ac7b1321\n100644 c37c3552744c832a1dd174e7d6711900c1999b18 2\t.github/copilot-instructions.md\n100644 73ed04bf205666dd650f8f96ef8cd4bf108555a5 3\t.github/copilot-instructions.md\n100644 d0d504746c56b1f35a220a4e711a0cd6c8a37d7a 2\t.github/pull_request_template.md\n100644 c753921a386ab90bd4fd2fd083cdb295c3830d89 3\t.github/pull_request_template.md\n100644 cf60d68282c69942411ec03e3c4897aaeece573e 2\tAGENTS.md\n100644 e184c9f58e890950d0713bce22649b86ee648ed0 3\tAGENTS.md\n100644 bdc66ee198430c4441e21eb1adf62ff717ca7cd0 2\tCONTRIBUTING.md\n100644 a18e7caaf26fae6b989867158a80e799d9901e49 3\tCONTRIBUTING.md\n\nAuto-merging .github/copilot-instructions.md\nCONFLICT (add/add): Merge conflict in .github/copilot-instructions.md\nAuto-merging .github/pull_request_template.md\nCONFLICT (add/add): Merge conflict in .github/pull_request_template.md\nAuto-merging AGENTS.md\nCONFLICT (add/add): Merge conflict in AGENTS.md\nAuto-merging CONTRIBUTING.md\nCONFLICT (add/add): Merge conflict in CONTRIBUTING.md\nAuto-merging README.md\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/38",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": false,
+      "title": "BugFix \\ SituationHistory&375Width IssueID:13",
+      "original_head": "a0e1b5a352d8b62fbd02a8bc8dd39ef8130546d9",
+      "original_branch": "adamjkeith:main",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/38",
+      "replacement": null,
+      "preview": {
+        "clean": false,
+        "output": "7e7f359ba79c8f86ed899861f27cf03a48ed0d13\n100644 b229a62015def2ce6a0788011dbae29248e037c8 1\tapp/models/__init__.py\n100644 f262bffd5a72356e6bab58df81c4b7fb4d2a4e1a 2\tapp/models/__init__.py\n100644 dbcacc5d052a2e98bbb22eadd6bb6b6448d07203 3\tapp/models/__init__.py\n\nAuto-merging app/migrations.py\nAuto-merging app/models/__init__.py\nCONFLICT (content): Merge conflict in app/models/__init__.py\nAuto-merging app/models/case.py\nAuto-merging app/services/case_service.py\nAuto-merging app/services/retention_service.py\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/39",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": false,
+      "title": "feat: pick a date range on the reports page (SOTS-20)",
+      "original_head": "d2b811badcd0fcffa73808f5ed0afd4c27ff4daa",
+      "original_branch": "Icarus828:feature/SOTS-20-reports-date-range",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/39",
+      "replacement": null,
+      "preview": {
+        "clean": false,
+        "output": "fca03f7d11791b825925568d2a758b3183cbc9eb\n100644 99362cddeccb5099a362f38ddb5b31b2e12714fc 1\tapp/views/cases.py\n100644 46e64071c8e823cb700a71c66cb0f268a0ac7d1b 2\tapp/views/cases.py\n100644 68699480e1e17f0774e05987adfdf5d089efbf5a 3\tapp/views/cases.py\n\nAuto-merging README.md\nAuto-merging app/services/case_service.py\nAuto-merging app/views/cases.py\nCONFLICT (content): Merge conflict in app/views/cases.py\nAuto-merging docs/status.md\nAuto-merging docs/user-guides/admin.md\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/40",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": false,
+      "title": "SOTS-19: Record outcomes as choices, not only free text",
+      "original_head": "e8c6721e69ae5b1212c67b8806887a805eb7de35",
+      "original_branch": "Lazygeniusbilal:bilal",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/40",
+      "replacement": null,
+      "preview": {
+        "clean": false,
+        "output": "e809e5fc2adbca40c48ddceca10a605d2cb57b54\n100644 8c125babd1b79d358a765e72457755d34486e082 1\tapp/services/case_service.py\n100644 48a87f9cb305ed73c7e9a8ae0f43d2132ab2555c 2\tapp/services/case_service.py\n100644 a3a7627f1396719d285f9f2cfe0b42b14a916fbb 3\tapp/services/case_service.py\n100644 971bc2e723567fdb1f3614d060e7072ac9cdc094 1\tapp/services/retention_service.py\n100644 a6f49732370538b303d713d0de30cba60abca589 2\tapp/services/retention_service.py\n100644 03c55c81affa3c65c2a44025a14fa3d5b2eabebc 3\tapp/services/retention_service.py\n100644 99362cddeccb5099a362f38ddb5b31b2e12714fc 1\tapp/views/cases.py\n100644 46e64071c8e823cb700a71c66cb0f268a0ac7d1b 2\tapp/views/cases.py\n100644 6742d16be2f7be94d2dd880142bde7224b5c1e8d 3\tapp/views/cases.py\n\nAuto-merging app/migrations.py\nAuto-merging app/services/case_service.py\nCONFLICT (content): Merge conflict in app/services/case_service.py\nAuto-merging app/services/retention_service.py\nCONFLICT (content): Merge conflict in app/services/retention_service.py\nAuto-merging app/services/seed_service.py\nAuto-merging app/views/cases.py\nCONFLICT (content): Merge conflict in app/views/cases.py\nAuto-merging docs/architecture.md\nAuto-merging tests/test_client_feedback.py\nAuto-merging tests/test_viable_mvp.py\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/41",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": true,
+      "title": "SOTS-13 (WIP): Add edit interaction case notes and outcome backend functionality",
+      "original_head": "cb22894745674d166dd7aa2014119d1bdac6b3a2",
+      "original_branch": "alhcomer:SOTS-13",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/41",
+      "replacement": null,
+      "preview": {
+        "clean": false,
+        "output": "6a043ce292c84c66319248d2ed65964244813c47\n100644 8c125babd1b79d358a765e72457755d34486e082 1\tapp/services/case_service.py\n100644 48a87f9cb305ed73c7e9a8ae0f43d2132ab2555c 2\tapp/services/case_service.py\n100644 05b116df2eba494b22c7eec34079bb9d43804099 3\tapp/services/case_service.py\n\nAuto-merging .gitignore\nAuto-merging app/services/case_service.py\nCONFLICT (content): Merge conflict in app/services/case_service.py\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/42",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": false,
+      "title": "SOTS-15: Make gender a dropdown",
+      "original_head": "abaf4984dd88267c1d873be135d5266589a04eb8",
+      "original_branch": "lucyannwilcock:feature/sots-15-gender-dropdown",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/42",
+      "replacement": null,
+      "preview": {
+        "clean": false,
+        "output": "cca27bfc39efa399a63e5825899dc56624774533\n100644 8c125babd1b79d358a765e72457755d34486e082 1\tapp/services/case_service.py\n100644 48a87f9cb305ed73c7e9a8ae0f43d2132ab2555c 2\tapp/services/case_service.py\n100644 0498e900201e1b6243b1ebcacb1085a053e2d4be 3\tapp/services/case_service.py\n\nAuto-merging app/models/case.py\nAuto-merging app/services/case_service.py\nCONFLICT (content): Merge conflict in app/services/case_service.py\nAuto-merging app/services/seed_service.py\nAuto-merging app/views/cases.py\nAuto-merging tests/test_client_feedback.py\nAuto-merging tests/test_demo_data.py\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/43",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": true,
+      "title": "[WIP] SOTS-08: Split “Settled” into Settled – Hotels and Settled – Temp accommodation",
+      "original_head": "2df3ebba6dfbaeb57e175f2b530ee96f5f95b3ca",
+      "original_branch": "SarahLSmith:sots-08-split-settled",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/43",
+      "replacement": null,
+      "preview": {
+        "clean": true,
+        "output": "fda6a6256849a95a6a4f3831d6540ee4fdcfb074\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/44",
+      "repository": "source",
+      "state": "open",
+      "merged_at": null,
+      "draft": false,
+      "title": "docs: establish volunteer and agent contribution guidance",
+      "original_head": "3d83e9df3f5d106ff81802b17ade4a0b6729a8f8",
+      "original_branch": "ChrisScottThomas:docs/volunteer-and-agent-guidance",
+      "original_base": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "recovery_ref": "refs/migration/issue-39/source/pulls/44",
+      "replacement": null,
+      "preview": {
+        "clean": true,
+        "output": "f608b1862f9bdd24e9fab2dcbf9d6b12a1adaca3\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/1",
+      "repository": "destination",
+      "state": "closed",
+      "merged_at": null,
+      "draft": false,
+      "title": "Testing PRs",
+      "original_head": "7fd500cee0f99fea61c4583322116a4936560076",
+      "original_branch": "adammetcalf:main",
+      "original_base": "ab92aea37a61f759417e5036c85f8f31a268be68",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/1",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/2",
+      "repository": "destination",
+      "state": "closed",
+      "merged_at": "2026-06-27T07:27:52Z",
+      "draft": false,
+      "title": "Populate read me",
+      "original_head": "ec633d3236c1c5070fd6f26deac8fc870986898f",
+      "original_branch": "adammetcalf:PopulateReadMe",
+      "original_base": "ab92aea37a61f759417e5036c85f8f31a268be68",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/2",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/29",
+      "repository": "destination",
+      "state": "closed",
+      "merged_at": "2026-11-16T11:06:11Z",
+      "draft": false,
+      "title": "chore: add uv dependencies, pre-commit hooks and CI quality gates",
+      "original_head": "a26cd99c935cb93d5aa621c8603c86338463f36e",
+      "original_branch": "Mastek4Good:chore/quality-gates",
+      "original_base": "2dc3564f785aa42acd1d8e1953e7e44fa31c7800",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/29",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/3",
+      "repository": "destination",
+      "state": "closed",
+      "merged_at": "2026-10-22T11:14:54Z",
+      "draft": false,
+      "title": "Migrate the case management app from quick-capture",
+      "original_head": "a4c8fe58d6005f141f2594c66ace9a0acfdcb9cd",
+      "original_branch": "Mastek4Good:migrate-quick-capture",
+      "original_base": "45cda50956ad575b3dd4b03b3b25059dc7843fb0",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/3",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/30",
+      "repository": "destination",
+      "state": "closed",
+      "merged_at": "2026-11-09T15:08:53Z",
+      "draft": false,
+      "title": "fix: remove regex DoS in note content check and cap note length",
+      "original_head": "e9f9b4f2b15b990f8287ed2f27d2a7c8bf85e5a9",
+      "original_branch": "Mastek4Good:fix/note-content-redos",
+      "original_base": "cac89072da32459e6ef9833d029359c29036c365",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/30",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/31",
+      "repository": "destination",
+      "state": "closed",
+      "merged_at": null,
+      "draft": false,
+      "title": "build(deps): bump python from 3.13-slim to 3.15-slim",
+      "original_head": "f835dbe2e1df21f48c2bfc382c8d093ad2ca1036",
+      "original_branch": "Mastek4Good:dependabot/docker/python-3.15-slim",
+      "original_base": "a11a29f8e36a9898b353995e501c347d54b28114",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/31",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/32",
+      "repository": "destination",
+      "state": "closed",
+      "merged_at": "2026-11-16T16:53:08Z",
+      "draft": false,
+      "title": "build(deps): bump actions/checkout from 4 to 7",
+      "original_head": "f9f32d7c8758c8e2e486777de5cb77f44c615440",
+      "original_branch": "Mastek4Good:dependabot/github_actions/actions/checkout-7",
+      "original_base": "a11a29f8e36a9898b353995e501c347d54b28114",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/32",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/33",
+      "repository": "destination",
+      "state": "closed",
+      "merged_at": "2026-11-16T16:56:48Z",
+      "draft": false,
+      "title": "build(deps): bump astral-sh/setup-uv from 6 to 7",
+      "original_head": "1a930fb6e035cf02df9745fd8bede596a78e142c",
+      "original_branch": "Mastek4Good:dependabot/github_actions/astral-sh/setup-uv-7",
+      "original_base": "2311b8c6cfc7e0b9b82db63244ab617fd4238eec",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/33",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/34",
+      "repository": "destination",
+      "state": "closed",
+      "merged_at": "2026-11-16T17:03:12Z",
+      "draft": false,
+      "title": "build(deps): bump amannn/action-semantic-pull-request from 5 to 6",
+      "original_head": "d61d47e2a0f03da8acd780c6b172f1079b0f73f5",
+      "original_branch": "Mastek4Good:dependabot/github_actions/amannn/action-semantic-pull-request-6",
+      "original_base": "348e4f61b34b0898db8c0e561703c478b13c2e8c",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/34",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/35",
+      "repository": "destination",
+      "state": "closed",
+      "merged_at": "2026-11-16T16:58:22Z",
+      "draft": false,
+      "title": "build(deps): bump github/codeql-action from 3 to 4",
+      "original_head": "fe689a57dafdac52b71433c110540f153b04f3d7",
+      "original_branch": "Mastek4Good:dependabot/github_actions/github/codeql-action-4",
+      "original_base": "2311b8c6cfc7e0b9b82db63244ab617fd4238eec",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/35",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/36",
+      "repository": "destination",
+      "state": "closed",
+      "merged_at": "2026-11-16T15:07:51Z",
+      "draft": false,
+      "title": "build(deps): bump the python-deps group with 12 updates",
+      "original_head": "0048978edc9f31de51d19911785e9f4b4c8f5913",
+      "original_branch": "Mastek4Good:dependabot/uv/python-deps-06a6fca289",
+      "original_base": "c9aba6677251b96c47b578c8deffb77302c103eb",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/36",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/37",
+      "repository": "destination",
+      "state": "closed",
+      "merged_at": null,
+      "draft": false,
+      "title": "build(deps): bump pyotp from 2.10.0 to 2.12.0 in the python-deps group",
+      "original_head": "c5213aa5bf319199124c7b01d8d4d59466fbf068",
+      "original_branch": "Mastek4Good:dependabot/uv/python-deps-ebd1bdfd84",
+      "original_base": "76bb9406a698e8ff2bca83f6967f6231999bd130",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/37",
+      "replacement": null,
+      "preview": null,
+      "disposition": "historical; original discussion retained"
+    },
+    {
+      "source": "https://github.com/Mastek4Good/open-cms/pull/38",
+      "repository": "destination",
+      "state": "open",
+      "merged_at": null,
+      "draft": false,
+      "title": "build(deps): bump the python-deps group across 1 directory with 4 updates",
+      "original_head": "f27a36b77cc24c16158237a1c223994eb42f5de5",
+      "original_branch": "Mastek4Good:dependabot/uv/python-deps-94860f5508",
+      "original_base": "76bb9406a698e8ff2bca83f6967f6231999bd130",
+      "recovery_ref": "refs/migration/issue-39/destination/pulls/38",
+      "replacement": null,
+      "preview": {
+        "clean": true,
+        "output": "6329d16dcc3fc665fa8efc02f074284d596eb213\n"
+      },
+      "disposition": "preserved; replacement pending review"
+    }
+  ],
+  "refs": [
+    {
+      "ref": "refs/migration/issue-39/source/heads/feature/capture-case-notes-0.1",
+      "sha": "a7461d353fc5ff92d103cb2050aaf1adcfca3320",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/source/heads/feature/capture-case-notes-0.2",
+      "sha": "68e5110d1a8c4ab7a06b133f5a87081f56399054",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/source/heads/feature/capture-case-notes-0.3",
+      "sha": "54a645ce886caf8d0909282e56406f0d3578c224",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/source/heads/main",
+      "sha": "1ed1d3182162a377ddebb1902d09173043fd7ed0",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/source/heads/refactor/move-to-mvc",
+      "sha": "f596cc1ed99a4fd1a775f067dda3f799ed31cda2",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/source/tags/v0.6.0",
+      "sha": "4fb330264696377230c78fa57c038671f2b137f7",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/source/tags/v0.5.0",
+      "sha": "471a53c1122f769d4118f3763c470b621bf41d23",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/source/tags/v0.4.0",
+      "sha": "471a53c1122f769d4118f3763c470b621bf41d23",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/source/tags/v0.3.0",
+      "sha": "54a645ce886caf8d0909282e56406f0d3578c224",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/destination/heads/dependabot/uv/python-deps-94860f5508",
+      "sha": "f27a36b77cc24c16158237a1c223994eb42f5de5",
+      "ancestor_of_baseline": false
+    },
+    {
+      "ref": "refs/migration/issue-39/destination/heads/feat/accessibility-scanning",
+      "sha": "14b8bf097b030e5bb15481287165a5c2604736d3",
+      "ancestor_of_baseline": false
+    },
+    {
+      "ref": "refs/migration/issue-39/destination/heads/fix/note-content-redos",
+      "sha": "e9f9b4f2b15b990f8287ed2f27d2a7c8bf85e5a9",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/destination/heads/fix/transcribe-audio-extension",
+      "sha": "cbb0b128579331da0b94093601f7cee8c8ddd55d",
+      "ancestor_of_baseline": false
+    },
+    {
+      "ref": "refs/migration/issue-39/destination/heads/main",
+      "sha": "76bb9406a698e8ff2bca83f6967f6231999bd130",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/destination/tags/v0.6.0",
+      "sha": "4fb330264696377230c78fa57c038671f2b137f7",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/destination/tags/v0.5.0",
+      "sha": "471a53c1122f769d4118f3763c470b621bf41d23",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/destination/tags/v0.4.0",
+      "sha": "471a53c1122f769d4118f3763c470b621bf41d23",
+      "ancestor_of_baseline": true
+    },
+    {
+      "ref": "refs/migration/issue-39/destination/tags/v0.3.0",
+      "sha": "54a645ce886caf8d0909282e56406f0d3578c224",
+      "ancestor_of_baseline": true
+    }
+  ]
+}
