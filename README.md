@@ -47,6 +47,10 @@ Please refer to `docs/architecture.md` for the full system architecture.
 
 ## Contributing
 
+Coding assistants follow [AGENTS.md](AGENTS.md). The
+[migration record](docs/migration/README.md) tracks rehearsal progress and
+cutover conditions. Preparation does not change the demo deployment.
+
 Pick up an [open issue](https://github.com/Mastek4Good/open-cms/issues) and see [CONTRIBUTING.md](CONTRIBUTING.md) for how to fork the repo and raise a pull request, and [docs/development.md](docs/development.md) for the dependency, linting and CI workflow.
 
 ## Run locally
