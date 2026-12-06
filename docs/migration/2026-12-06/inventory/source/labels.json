@@ -1,0 +1,101 @@
+[
+  {
+    "id": 11565803645,
+    "node_id": "LA_kwDOTc6DSs8AAAACsWAofQ",
+    "url": "https://api.github.com/repos/enkaypeter/quick-capture/labels/bug",
+    "name": "bug",
+    "color": "d73a4a",
+    "default": true,
+    "description": "Something isn't working",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11565803656,
+    "node_id": "LA_kwDOTc6DSs8AAAACsWAoiA",
+    "url": "https://api.github.com/repos/enkaypeter/quick-capture/labels/documentation",
+    "name": "documentation",
+    "color": "0075ca",
+    "default": true,
+    "description": "Improvements or additions to documentation",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11565803663,
+    "node_id": "LA_kwDOTc6DSs8AAAACsWAojw",
+    "url": "https://api.github.com/repos/enkaypeter/quick-capture/labels/duplicate",
+    "name": "duplicate",
+    "color": "cfd3d7",
+    "default": true,
+    "description": "This issue or pull request already exists",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11565803668,
+    "node_id": "LA_kwDOTc6DSs8AAAACsWAolA",
+    "url": "https://api.github.com/repos/enkaypeter/quick-capture/labels/enhancement",
+    "name": "enhancement",
+    "color": "a2eeef",
+    "default": true,
+    "description": "New feature or request",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11565803682,
+    "node_id": "LA_kwDOTc6DSs8AAAACsWAoog",
+    "url": "https://api.github.com/repos/enkaypeter/quick-capture/labels/good%20first%20issue",
+    "name": "good first issue",
+    "color": "7057ff",
+    "default": true,
+    "description": "Good for newcomers",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11565803676,
+    "node_id": "LA_kwDOTc6DSs8AAAACsWAonA",
+    "url": "https://api.github.com/repos/enkaypeter/quick-capture/labels/help%20wanted",
+    "name": "help wanted",
+    "color": "008672",
+    "default": true,
+    "description": "Extra attention is needed",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11565803690,
+    "node_id": "LA_kwDOTc6DSs8AAAACsWAoqg",
+    "url": "https://api.github.com/repos/enkaypeter/quick-capture/labels/invalid",
+    "name": "invalid",
+    "color": "e4e669",
+    "default": true,
+    "description": "This doesn't seem right",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11565803697,
+    "node_id": "LA_kwDOTc6DSs8AAAACsWAosQ",
+    "url": "https://api.github.com/repos/enkaypeter/quick-capture/labels/question",
+    "name": "question",
+    "color": "d876e3",
+    "default": true,
+    "description": "Further information is requested",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11565803704,
+    "node_id": "LA_kwDOTc6DSs8AAAACsWAouA",
+    "url": "https://api.github.com/repos/enkaypeter/quick-capture/labels/wontfix",
+    "name": "wontfix",
+    "color": "ffffff",
+    "default": true,
+    "description": "This will not be worked on",
+    "archived_at": null,
+    "archived_by": null
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "v0.6.0",
+    "zipball_url": "https://api.github.com/repos/Mastek4Good/open-cms/zipball/refs/tags/v0.6.0",
+    "tarball_url": "https://api.github.com/repos/Mastek4Good/open-cms/tarball/refs/tags/v0.6.0",
+    "commit": {
+      "sha": "4fb330264696377230c78fa57c038671f2b137f7",
+      "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/4fb330264696377230c78fa57c038671f2b137f7"
+    },
+    "node_id": "REF_kwDOTD3KwrByZWZzL3RhZ3MvdjAuNi4w"
+  },
+  {
+    "name": "v0.5.0",
+    "zipball_url": "https://api.github.com/repos/Mastek4Good/open-cms/zipball/refs/tags/v0.5.0",
+    "tarball_url": "https://api.github.com/repos/Mastek4Good/open-cms/tarball/refs/tags/v0.5.0",
+    "commit": {
+      "sha": "471a53c1122f769d4118f3763c470b621bf41d23",
+      "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/471a53c1122f769d4118f3763c470b621bf41d23"
+    },
+    "node_id": "REF_kwDOTD3KwrByZWZzL3RhZ3MvdjAuNS4w"
+  },
+  {
+    "name": "v0.4.0",
+    "zipball_url": "https://api.github.com/repos/Mastek4Good/open-cms/zipball/refs/tags/v0.4.0",
+    "tarball_url": "https://api.github.com/repos/Mastek4Good/open-cms/tarball/refs/tags/v0.4.0",
+    "commit": {
+      "sha": "471a53c1122f769d4118f3763c470b621bf41d23",
+      "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/471a53c1122f769d4118f3763c470b621bf41d23"
+    },
+    "node_id": "REF_kwDOTD3KwrByZWZzL3RhZ3MvdjAuNC4w"
+  },
+  {
+    "name": "v0.3.0",
+    "zipball_url": "https://api.github.com/repos/Mastek4Good/open-cms/zipball/refs/tags/v0.3.0",
+    "tarball_url": "https://api.github.com/repos/Mastek4Good/open-cms/tarball/refs/tags/v0.3.0",
+    "commit": {
+      "sha": "54a645ce886caf8d0909282e56406f0d3578c224",
+      "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/54a645ce886caf8d0909282e56406f0d3578c224"
+    },
+    "node_id": "REF_kwDOTD3KwrByZWZzL3RhZ3MvdjAuMy4w"
+  }
+]
