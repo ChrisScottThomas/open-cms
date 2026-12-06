@@ -630,7 +630,7 @@ Detailed rationale for significant decisions is documented in `/docs/adrs/`:
 - [ADR-009: Shared Demo Account](adrs/009-shared-demo-account.md) — any-code MFA and a nightly data reset for the demo login
 - [ADR-010: uv and Automated Quality Gates](adrs/010-uv-and-automated-quality-gates.md) — locked dependencies, ruff, pre-commit and CI
 - [ADR-011: Repository and Deployment Continuity](adrs/011-repository-and-deployment-continuity.md) — source decision retained during rehearsal
-- [ADR-012: Development Migration](adrs/012-development-migration.md) — proposed cutover and delivery conditions
+- [ADR-012: Development Migration](adrs/012-development-migration.md) — accepted development cutover and temporary delivery gap
 
 ## Future Considerations
 

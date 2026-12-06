@@ -1,0 +1,529 @@
+{
+  "baseline": "ef0c9151ce24458cc74b7e6f8d1a2cb7dc9c7254",
+  "publication": "pending explicit contributor approval",
+  "pulls": [
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/30",
+      "source_number": 30,
+      "author": "Shekhina01",
+      "original_branch": "Shekhina01:sots-03-my-cases",
+      "original_head": "29bc8fcd919ff35192e8af8504ec42f3dc000d8c",
+      "branch": "migration/source-pr-30",
+      "head": "6c0f30720559ac9cc8b58a73fcf5f253f31fb463",
+      "draft": true,
+      "title": "chore: migrate Show \u201cMy cases\u201d",
+      "destination_issue": 6,
+      "body_file": "pull-requests/source-30.md",
+      "replacement": null,
+      "notes": "The original draft contained a Python indentation error and removed regression tests. The migration fixes the indentation, retains the destination tests, and updates the home-screen assertion and worker guide for the intended My cases layout. Assignment/archive coverage remains for the feature author to complete."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/31",
+      "source_number": 31,
+      "author": "arjan07",
+      "original_branch": "arjan07:sots-16-sign-in-sign-up",
+      "original_head": "f81b8c091a8da2737e656110585e777b6c989777",
+      "branch": "migration/source-pr-31",
+      "head": "421b5354c43b08f64f8dc0bd6877ec0025b14d40",
+      "draft": false,
+      "title": "feat: Clearer sign-up and sign-in on the landing page (SOTS-16)",
+      "destination_issue": 19,
+      "body_file": "pull-requests/source-31.md",
+      "replacement": null,
+      "notes": "The source approval remains historical evidence: https://github.com/enkaypeter/quick-capture/pull/31#pullrequestreview-6157587655. It does not approve this destination combination."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/32",
+      "source_number": 32,
+      "author": "adam-s-brown",
+      "original_branch": "adam-s-brown:sots-17-tag-options",
+      "original_head": "ca79e76651fea2f89c26868e493fba0c04c2d054",
+      "branch": "migration/source-pr-32",
+      "head": "58304364ddd9609677bb67839e55f67a290d196b",
+      "draft": false,
+      "title": "feat: Replace the quick tags with new options",
+      "destination_issue": 20,
+      "body_file": "pull-requests/source-32.md",
+      "replacement": null,
+      "notes": "Retains legacy tags alongside the new choices. Coordinate future reporting work with the outcomes and date-range replacements."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/33",
+      "source_number": 33,
+      "author": "kbraszkiewicz",
+      "original_branch": "kbraszkiewicz:feat/current-housing-situation",
+      "original_head": "984190466ba5906c599e8e34cb936c6d607c3e60",
+      "branch": "migration/source-pr-33",
+      "head": "c1d48de85e98eb684fc025bc75bdbc8363a98c4b",
+      "draft": false,
+      "title": "chore: migrate SOTS-08: Rename to \u201cCurrent housing situation\u201d and define its options once",
+      "destination_issue": 12,
+      "body_file": "pull-requests/source-33.md",
+      "replacement": null,
+      "notes": "The source title says SOTS-08, but the implementation and linked issue are SOTS-09 (#12). Coordinate housing choices with source #38 (history) and #43 (Settled projects)."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/34",
+      "source_number": 34,
+      "author": "Icarus828",
+      "original_branch": "Icarus828:feature/SOTS-05-search-bar-case-list",
+      "original_head": "b11673e02116558d1db0f50b657075284c7a3e33",
+      "branch": "migration/source-pr-34",
+      "head": "0fde28110772b10cd3ddc5f115b529c40de71794",
+      "draft": false,
+      "title": "feat: add search bar to active cases and cases to review pages (SOTS-05)",
+      "destination_issue": 8,
+      "body_file": "pull-requests/source-34.md",
+      "replacement": null,
+      "notes": "Preserves the shared search predicate and destination access logging. Search terms remain excluded from access logs. Source #36 changes the same list page; combine filters and search before merging both."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/36",
+      "source_number": 36,
+      "author": "prathameshmhatre",
+      "original_branch": "prathameshmhatre:sots-04-key-worker-filter",
+      "original_head": "2af0de655c7b324d08af6222a164232762db47a1",
+      "branch": "migration/source-pr-36",
+      "head": "f73398eb3b6087ac2cbaa91f801a70a4ea197562",
+      "draft": true,
+      "title": "feat: filter active cases by key worker (SOTS-04)",
+      "destination_issue": 7,
+      "body_file": "pull-requests/source-36.md",
+      "replacement": null,
+      "notes": "Retains the author\u2019s draft flag. A type annotation was reconciled with destination Python conventions. Source #34 changes the same list page; combine search and worker filtering before merging both."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/37",
+      "source_number": 37,
+      "author": "arjan07",
+      "original_branch": "arjan07:sots-02-contribution-docs",
+      "original_head": "e9fdf310dcc0957d487d0618243db0fdf7e158a7",
+      "branch": "migration/source-pr-37",
+      "head": "5a60075cf8cd8fdba547eea6e88dfd20ed1e5f86",
+      "draft": false,
+      "title": "docs: Add contribution documentation (SOTS-02)",
+      "destination_issue": 5,
+      "body_file": "pull-requests/source-37.md",
+      "replacement": null,
+      "notes": "PR #40 already consolidated this guidance with source #44 and destination uv conventions. This branch retains the original #37 commits as ancestors and adds the provenance note, without reinstating competing instructions. Author/reviewer agreement is still required before superseding the source PR."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/38",
+      "source_number": 38,
+      "author": "adamjkeith",
+      "original_branch": "adamjkeith:main",
+      "original_head": "a0e1b5a352d8b62fbd02a8bc8dd39ef8130546d9",
+      "branch": "migration/source-pr-38",
+      "head": "dffc815737013dbcc4f3637276de54a86ef83063",
+      "draft": false,
+      "title": "chore: migrate BugFix \\ SituationHistory&375Width IssueID:13",
+      "destination_issue": 13,
+      "body_file": "pull-requests/source-38.md",
+      "replacement": null,
+      "notes": "Preserves the new housing-history table, backfill and erasure behaviour alongside destination imports. Coordinate with source #33/#43. Check migration order again when another schema PR merges."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/39",
+      "source_number": 39,
+      "author": "Icarus828",
+      "original_branch": "Icarus828:feature/SOTS-20-reports-date-range",
+      "original_head": "d2b811badcd0fcffa73808f5ed0afd4c27ff4daa",
+      "branch": "migration/source-pr-39",
+      "head": "4304f73aec40f9ed794a0093c60801c8c294272d",
+      "draft": false,
+      "title": "feat: pick a date range on the reports page (SOTS-20)",
+      "destination_issue": 23,
+      "body_file": "pull-requests/source-39.md",
+      "replacement": null,
+      "notes": "Preserves the destination note-limit imports alongside the range parser. Coordinate report counts/export with source #32 and #40; independent green checks do not validate their combination."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/40",
+      "source_number": 40,
+      "author": "Lazygeniusbilal",
+      "original_branch": "Lazygeniusbilal:bilal",
+      "original_head": "e8c6721e69ae5b1212c67b8806887a805eb7de35",
+      "branch": "migration/source-pr-40",
+      "head": "411291c116363ef2fd44f36f5738f51d0fdcf7f0",
+      "draft": false,
+      "title": "chore: migrate SOTS-19: Record outcomes as choices, not only free text",
+      "destination_issue": 22,
+      "body_file": "pull-requests/source-40.md",
+      "replacement": null,
+      "notes": "Preserves destination note-length validation while adding structured outcomes and outcome_notes. Coordinate with source #39 (date filtering), #32 (tags) and #41 (editing); check schema ordering when those changes combine."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/41",
+      "source_number": 41,
+      "author": "alhcomer",
+      "original_branch": "alhcomer:SOTS-13",
+      "original_head": "cb22894745674d166dd7aa2014119d1bdac6b3a2",
+      "branch": "migration/source-pr-41",
+      "head": "3bd204495a131fbfa0b95ff17a112788087e7bdb",
+      "draft": true,
+      "title": "chore: migrate SOTS-13 (WIP): Add edit interaction case notes and outcome backend functionality",
+      "destination_issue": 16,
+      "body_file": "pull-requests/source-41.md",
+      "replacement": null,
+      "notes": "Preserves this unfinished backend contribution as a draft. It has no edit route, three-day/ownership enforcement, sanitisation/audit handling for edits, or migration for its new draft column. These are feature-review blockers retained for its author, not completed by migration. Coordinate the outcome field with source #40."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/42",
+      "source_number": 42,
+      "author": "lucyannwilcock",
+      "original_branch": "lucyannwilcock:feature/sots-15-gender-dropdown",
+      "original_head": "abaf4984dd88267c1d873be135d5266589a04eb8",
+      "branch": "migration/source-pr-42",
+      "head": "7ad399f15380030f871c25f66a2d760077a98e2e",
+      "draft": false,
+      "title": "chore: migrate SOTS-15: Make gender a dropdown",
+      "destination_issue": 18,
+      "body_file": "pull-requests/source-42.md",
+      "replacement": null,
+      "notes": "Historical review notes explain that SOTS staff supplied the choices and discuss compatibility with old values: https://github.com/enkaypeter/quick-capture/pull/42#discussion_r4782442679 and https://github.com/enkaypeter/quick-capture/pull/42#discussion_r4782446923. Preserve these as context, not new approval."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/43",
+      "source_number": 43,
+      "author": "SarahLSmith",
+      "original_branch": "SarahLSmith:sots-08-split-settled",
+      "original_head": "2df3ebba6dfbaeb57e175f2b530ee96f5f95b3ca",
+      "branch": "migration/source-pr-43",
+      "head": "e1825a369c04044703bbdbd619fb3771466f25f5",
+      "draft": true,
+      "title": "chore: migrate [WIP] SOTS-08: Split \u201cSettled\u201d into Settled \u2013 Hotels and Settled \u2013 Temp accommodation",
+      "destination_issue": 11,
+      "body_file": "pull-requests/source-43.md",
+      "replacement": null,
+      "notes": "Preserves the unfinished model-only draft, including the legacy Settled option. Templates and demo coverage still need reconciliation; do not treat it as a completed feature. Coordinate with source #33 and #38."
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/44",
+      "original_head": "3d83e9df3f5d106ff81802b17ade4a0b6729a8f8",
+      "replacement": "https://github.com/Mastek4Good/open-cms/pull/40",
+      "disposition": "Original head is an ancestor of merged baseline; guidance adapted in #40. No duplicate PR needed."
+    }
+  ],
+  "issues": [
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/10",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/10",
+      "title": "SOTS-07: Archived cases page and an Unarchive button",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [],
+      "notice_file": "issue-notices/source-10.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/11",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/11",
+      "title": "SOTS-08: Split \u201cSettled\u201d into Settled \u2013 Hotels and Settled \u2013 Temp accommodation",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "SarahLSmith",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/11#issuecomment-7356249636"
+        }
+      ],
+      "notice_file": "issue-notices/source-11.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/12",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/12",
+      "title": "SOTS-09: Rename to \u201cCurrent housing situation\u201d and define its options once",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "kbraszkiewicz",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/12#issuecomment-7354202452"
+        }
+      ],
+      "notice_file": "issue-notices/source-12.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/13",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/13",
+      "title": "SOTS-10: Keep a history of housing situation changes",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "adamjkeith",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/13#issuecomment-7355980973"
+        }
+      ],
+      "notice_file": "issue-notices/source-13.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/14",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/14",
+      "title": "SOTS-11: Show the housing history on the case page",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [],
+      "notice_file": "issue-notices/source-14.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/15",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/15",
+      "title": "SOTS-12: Merge the \u201cLegacy notes\u201d box into Recent history",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "enkaypeter",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/15#issuecomment-7354204753"
+        }
+      ],
+      "notice_file": "issue-notices/source-15.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/16",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/16",
+      "title": "SOTS-13: Let a worker edit their own case note for 3 days (server side)",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "alhcomer",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/16#issuecomment-7354072131"
+        }
+      ],
+      "notice_file": "issue-notices/source-16.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/17",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/17",
+      "title": "SOTS-14: Edit button on your own recent case notes",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [],
+      "notice_file": "issue-notices/source-17.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/18",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/18",
+      "title": "SOTS-15: Make gender a dropdown",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "lucyannwilcock",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/18#issuecomment-7353987316"
+        }
+      ],
+      "notice_file": "issue-notices/source-18.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/19",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/19",
+      "title": "SOTS-16: Clearer sign-up and sign-in on the landing page",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "arjan07",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/19#issuecomment-7354108550"
+        }
+      ],
+      "notice_file": "issue-notices/source-19.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/20",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/20",
+      "title": "SOTS-17: Replace the tick boxes with Clair's top eight",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "adam-s-brown",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/20#issuecomment-7354037223"
+        }
+      ],
+      "notice_file": "issue-notices/source-20.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/21",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/21",
+      "title": "SOTS-18: A \u201cMore support\u201d list for the rest of the monthly report",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [],
+      "notice_file": "issue-notices/source-21.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/22",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/22",
+      "title": "SOTS-19: Record outcomes as choices, not only free text",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "Lazygeniusbilal",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/22#issuecomment-7354872268"
+        }
+      ],
+      "notice_file": "issue-notices/source-22.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/23",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/23",
+      "title": "SOTS-20: Pick a date range on the reports page",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "Icarus828",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/23#issuecomment-7356570795"
+        }
+      ],
+      "notice_file": "issue-notices/source-23.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/24",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/24",
+      "title": "SOTS-21: Headline numbers: people supported and new people, by gender",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [],
+      "notice_file": "issue-notices/source-24.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/25",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/25",
+      "title": "SOTS-22: Headline numbers: temporary accommodation and permanently housed",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [],
+      "notice_file": "issue-notices/source-25.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/26",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/26",
+      "title": "SOTS-23: Headline numbers: initial assessments, monthly and rolling",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [],
+      "notice_file": "issue-notices/source-26.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/27",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/27",
+      "title": "SOTS-24: Monthly outreach stats page in Clair's format",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [],
+      "notice_file": "issue-notices/source-27.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/28",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/28",
+      "title": "SOTS-25: A \u201cSend feedback\u201d button for testers",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [],
+      "notice_file": "issue-notices/source-28.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/35",
+      "destination": null,
+      "title": "SOTS 26: Prevent browser autofill and autocomplete suggestions on personal data fields",
+      "source_state": "open",
+      "disposition": "create with needs-triage; remains open",
+      "claims": [
+        {
+          "author": "Lazygeniusbilal",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/35#issuecomment-7392668053"
+        }
+      ],
+      "notice_file": null,
+      "body_file": "sots-26.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/4",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/4",
+      "title": "SOTS-01: Run the test suite on every pull request",
+      "source_state": "open",
+      "disposition": "proposed exception: retain closed, change reason to completed; CI/guidance delivered in destination main",
+      "claims": [
+        {
+          "author": "antgobar",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/4#issuecomment-6639447706"
+        }
+      ],
+      "notice_file": "issue-notices/source-4.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/5",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/5",
+      "title": "SOTS-02: Add CONTRIBUTING.md and a pull request template",
+      "source_state": "open",
+      "disposition": "proposed exception: retain closed, change reason to completed; CI/guidance delivered in destination main",
+      "claims": [
+        {
+          "author": "arjan07",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/5#issuecomment-7356178372"
+        }
+      ],
+      "notice_file": "issue-notices/source-5.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/6",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/6",
+      "title": "SOTS-03: Show \u201cMy cases\u201d as a list of names on the home screen",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "Shekhina01",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/6#issuecomment-6639219638"
+        }
+      ],
+      "notice_file": "issue-notices/source-6.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/7",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/7",
+      "title": "SOTS-04: Filter \u201cAll active cases\u201d by key worker",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "prathameshmhatre",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/7#issuecomment-7354745265"
+        }
+      ],
+      "notice_file": "issue-notices/source-7.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/8",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/8",
+      "title": "SOTS-05: Add a search bar to every case list page",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [
+        {
+          "author": "Icarus828",
+          "url": "https://github.com/enkaypeter/quick-capture/issues/8#issuecomment-7354191823"
+        }
+      ],
+      "notice_file": "issue-notices/source-8.md"
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/issues/9",
+      "destination": "https://github.com/Mastek4Good/open-cms/issues/9",
+      "title": "SOTS-06: \u201cCases to review\u201d means no activity for two weeks",
+      "source_state": "open",
+      "disposition": "reopen with source state; retain existing labels",
+      "claims": [],
+      "notice_file": "issue-notices/source-9.md"
+    }
+  ],
+  "tracking_issue": {
+    "number": 39,
+    "action": "reopen; migration incomplete; retain labels",
+    "automatic_approval": "rejected reopening without explicit issue-edit authorisation; no mutation occurred"
+  }
+}
