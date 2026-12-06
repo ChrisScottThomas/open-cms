@@ -13,14 +13,18 @@ from pathlib import Path
 REPOSITORIES = {"source": "enkaypeter/quick-capture", "destination": "Mastek4Good/open-cms"}
 
 
-def github(repository, endpoint):
+def github_pages(repository, endpoint):
     result = subprocess.run(  # noqa: S603 -- fixed executable, arguments passed without a shell
         ["gh", "api", "--paginate", "--slurp", f"repos/{repository}/{endpoint}"],  # noqa: S607 -- gh must be on PATH
         check=True,
         capture_output=True,
         text=True,
     )
-    pages = json.loads(result.stdout)
+    return json.loads(result.stdout)
+
+
+def github(repository, endpoint):
+    pages = github_pages(repository, endpoint)
     if isinstance(pages[0], list):
         return [item for page in pages for item in page]
     if len(pages) != 1:
@@ -61,28 +65,16 @@ def capture(output):
                 pull["files"] = github(repository, f"pulls/{number}/files?per_page=100")
                 sha = pull["head"]["sha"]
                 # The status endpoint paginates status records. Check runs have a
-                # different envelope; use gh's pagination-aware jq extraction.
+                # different envelope; flatten their check_runs arrays separately.
                 pull["statuses"] = github(repository, f"commits/{sha}/statuses?per_page=100")
-                pull["check_runs"] = check_runs(repository, sha)
+                pull["check_runs"] = [
+                    run
+                    for page in github_pages(repository, f"commits/{sha}/check-runs?per_page=100")
+                    for run in page["check_runs"]
+                ]
             write_json(directory / f"pull-{number}.json", pull)
     manifest["completed_at"] = datetime.now(UTC).isoformat()
     write_json(output / "manifest.json", manifest)
-
-
-def check_runs(repository, sha):
-    result = subprocess.run(  # noqa: S603 -- fixed executable, no shell
-        [  # noqa: S607 -- gh must be on PATH
-            "gh",
-            "api",
-            "--paginate",
-            "--slurp",
-            f"repos/{repository}/commits/{sha}/check-runs?per_page=100",
-        ],
-        check=True,
-        capture_output=True,
-        text=True,
-    )
-    return [run for page in json.loads(result.stdout) for run in page["check_runs"]]
 
 
 if __name__ == "__main__":
