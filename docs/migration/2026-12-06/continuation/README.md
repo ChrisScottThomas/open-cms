@@ -200,3 +200,13 @@ SOTS-26 counterpart, and unchanged upstream branches/tags. All 44 source issue/P
 records retain their titles, bodies, states, labels and assignees. The original
 source remains available for historical reviews and discussions. This verifies
 the destination publication phase, not completion of every #39 requirement.
+
+## Independent publication review
+
+Fixed points: `b51ee2a..bec2008`. Separate Standards and Spec reviews reported
+zero findings in the approved publication phase. They checked the issue/PR/body
+mappings, four draft flags, labels/assignees, all original-head/baseline ancestry,
+and honest completion wording against the recorded evidence. They did not rerun
+application/browser checks or independently query live GitHub. Live publication
+assertions were performed by the primary agent and recorded in the verification
+snapshot. No runtime or workflow change was introduced during publication.

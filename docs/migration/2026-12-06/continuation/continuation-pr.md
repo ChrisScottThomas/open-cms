@@ -71,5 +71,6 @@ feature merge, deployment, source closure/notice or Slack post was performed.
 Codex preserved original contributions, resolved local migration conflicts,
 prepared and published the approved destination plan, verified the resulting
 objects and unchanged source/upstream refs, and recorded checks and the cutover
-decision. Two independent preparation reviews reported no unresolved defects
-after handover fixes. The contributor remains responsible for reviewing the work.
+decision. Independent Standards and Spec reviews of both preparation and publication
+reported no unresolved defects after handover fixes. Publication reviewers
+checked local evidence/history; the primary agent performed live verification. The contributor remains responsible for reviewing the work.
