@@ -1,3 +1,5 @@
+![CI](https://github.com/Mastek4Good/open-cms/actions/workflows/ci.yml/badge.svg?branch=main)
+
 > ## ⚠️ Not ready for live data
 >
 > Four things must happen before real case data is entered, and **none of them
