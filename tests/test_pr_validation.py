@@ -48,14 +48,22 @@ def test_only_applicable_jobs_are_required(mode):
     assert ("not applicable" in summary) == (mode == "docs")
 
 
+@pytest.mark.parametrize(
+    ("job", "label"),
+    [("browser", "Chromium at 375px"), ("dependency-audit", "Dependency audit")],
+)
 @pytest.mark.parametrize("result", ["failure", "cancelled", "skipped", None])
-def test_any_non_successful_applicable_job_blocks_validation(result):
+def test_any_non_successful_applicable_job_blocks_validation(job, label, result):
     needs = results("full")
     if result is None:
-        del needs["browser"]
+        del needs[job]
     else:
-        needs["browser"]["result"] = result
-    assert not evaluate_checks(needs)[1]
+        needs[job]["result"] = result
+
+    summary, passed = evaluate_checks(needs)
+
+    assert not passed
+    assert f"| {label} | {result or 'missing'} |" in summary
 
 
 def test_failed_classification_blocks_validation():
@@ -66,17 +74,3 @@ def test_failed_classification_blocks_validation():
     assert "Could not classify" in summary
     assert "| File hygiene | success |" in summary
     assert "| Chromium at 375px | applicability undetermined |" in summary
-
-
-@pytest.mark.parametrize("result", ["failure", "cancelled", "skipped", None])
-def test_unsuccessful_dependency_audit_blocks_full_validation(result):
-    needs = results("full")
-    if result is None:
-        del needs["dependency-audit"]
-    else:
-        needs["dependency-audit"]["result"] = result
-
-    summary, passed = evaluate_checks(needs)
-
-    assert not passed
-    assert f"| Dependency audit | {result or 'missing'} |" in summary

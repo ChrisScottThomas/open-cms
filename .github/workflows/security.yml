@@ -28,7 +28,7 @@ jobs:
       - name: Audit locked runtime dependencies
         run: |
           uv export --frozen --no-dev --no-emit-project --no-hashes -o "$RUNNER_TEMP/requirements.txt"
-          uvx pip-audit -r "$RUNNER_TEMP/requirements.txt" --no-deps --disable-pip
+          uv run --locked pip-audit -r "$RUNNER_TEMP/requirements.txt" --no-deps --disable-pip
 
   codeql:
     if: ${{ github.event_name != 'pull_request' || inputs.check == 'codeql' }}
