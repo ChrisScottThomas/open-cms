@@ -188,7 +188,10 @@ one maintained home.
   audit logging; preserve authorisation, CSRF and encryption controls. See
   [security controls](docs/operations/security-controls.md) for the details.
 - Check UI changes at 375px wide, with usable tap targets and the charity's
-  agreed language. Provide screenshots where they help review.
+  agreed language. Run the separate [browser suite](docs/browser-testing.md)
+  for affected UI work and review its screenshots; the normal pytest suite does
+  not render browser layouts. Record any real-phone checks and limitations using
+  the guide's checklist. Provide screenshots where they help review.
 - Update affected demo data, user guides, architecture and operational guidance.
   A change should not leave conflicting instructions for the next contributor.
 - Use fictional data throughout. Use vendored browser assets and existing private
