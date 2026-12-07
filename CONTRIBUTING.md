@@ -151,6 +151,10 @@ alongside the agreed change and link unresolved discrepancies for follow-up.
 
 ## Using coding assistants
 
+The [shared agent skill guide](docs/agent-workflow.md) explains the pinned
+project-local Matt Pocock suite, supported clients and issue-to-PR workflow.
+It is optional tooling; contributors without an assistant follow this same guide.
+
 AI assistance is welcome. You own the resulting change: read and understand it,
 verify it, answer review questions and correct problems. Disclose substantial
 assistance in the PR, for example, "an agent drafted the tests; I reviewed and
