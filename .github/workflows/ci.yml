@@ -123,6 +123,11 @@ jobs:
 
   secret-scan:
     if: github.event_name == 'pull_request'
+    # The reusable workflow declares the CodeQL job even when it is skipped.
+    # Each selected security job still declares its own token permissions.
+    permissions:
+      contents: read
+      security-events: write
     uses: ./.github/workflows/security.yml
     with:
       check: secret-scan
@@ -140,6 +145,11 @@ jobs:
   dependency-audit:
     needs: classify
     if: needs.classify.outputs.mode == 'full'
+    # The reusable workflow declares the CodeQL job even when it is skipped.
+    # Each selected security job still declares its own token permissions.
+    permissions:
+      contents: read
+      security-events: write
     uses: ./.github/workflows/security.yml
     with:
       check: dependency-audit

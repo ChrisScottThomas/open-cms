@@ -25,6 +25,8 @@ jobs:
     outputs:
       audit-outcome: ${{ steps.audit.outcome }}
     name: Dependency audit
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     # Report-only until the currently pinned cryptography/pytest advisories are
     # resolved; remove this line to make it a blocking check.
@@ -63,6 +65,8 @@ jobs:
   secret-scan:
     if: ${{ github.event_name != 'pull_request' || inputs.check == 'secret-scan' }}
     name: Secret scan
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
