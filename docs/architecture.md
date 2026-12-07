@@ -631,6 +631,7 @@ Detailed rationale for significant decisions is documented in `/docs/adrs/`:
 - [ADR-010: uv and Automated Quality Gates](adrs/010-uv-and-automated-quality-gates.md) — locked dependencies, ruff, pre-commit and CI
 - [ADR-011: Repository and Deployment Continuity](adrs/011-repository-and-deployment-continuity.md) — historical source constraint, superseded for development by ADR-012
 - [ADR-012: Development Migration](adrs/012-development-migration.md) — accepted development cutover and temporary delivery gap
+- [ADR-013: Pull Request Merge Enforcement](adrs/013-pull-request-merge-enforcement.md) — proposed GitHub checks and human approval for `main`
 
 ## Future Considerations
 

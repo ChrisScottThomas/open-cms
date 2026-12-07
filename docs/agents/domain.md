@@ -5,9 +5,8 @@ Quick Capture is one application/domain context. Before changing an area, read
 [architecture decisions](../adrs), and the affected user/operations guidance.
 Accepted decisions constrain implementation; surface conflicts explicitly.
 
-Use the repository-root `GLOSSARY.md` if one is introduced. There is no glossary
-at this revision: use the charity's terms in the existing guides and models.
-Do not invent terminology or create a glossary merely to complete skill setup.
+Use the [Quick Capture glossary](../../GLOSSARY.md) for agreed terms and the
+charity's language in the user guides for terms the glossary does not cover.
 
 The existing ADR directory is **docs/adrs**, not the upstream setup template's
 singular directory. Preserve its numbering and accepted/proposed statuses. The
