@@ -150,6 +150,16 @@ GitHub Actions; monthly for the Docker base image. Dependabot updates
 In repository settings, require the CI jobs (Lockfile, Lint & format, Tests,
 Docker build, PR title) to pass before merging to `main`.
 
+## Browser tests at phone width
+
+The separate [browser-testing guide](browser-testing.md) covers the locked
+Playwright/pytest suite, temporary local server and fictional fixtures. Run
+`uv run --group browser pytest -c pytest-browser.ini -q` after installing managed
+Chromium as described there. The ordinary `uv run pytest -q` suite remains
+independent and does not launch a browser. The **Mobile browser checks** Actions
+workflow runs the same browser command on PRs and supports manual runs after it
+is registered on the default branch. Review its screenshots as well as assertions.
+
 ## Docker
 
 The `Dockerfile` is for local development only (see the README). It copies uv
