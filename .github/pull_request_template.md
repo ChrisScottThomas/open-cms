@@ -1,6 +1,8 @@
 ## What changed and why
 
-<!-- Link the issue and agreed outcome. Use Closes #<number> only for completed issues. -->
+<!-- State the agreed outcome. For each issue this PR fulfils, add Closes #<number>
+in this description so GitHub closes the issue on merge into main. For partial
+work, use Refs #<number> and say what remains. -->
 
 ## How I checked it
 
@@ -20,6 +22,8 @@ If evidence is pending, identify what still needs capturing. -->
 ## Checklist
 
 - [ ] The change meets the agreed issue outcome.
+- [ ] Each fully resolved issue uses a closing keyword in this PR description
+  and appears under **Development**. Partial work uses an issue reference.
 - [ ] The evidence above covers the changed behaviour and records any limitations.
 - [ ] Schema changes have a new idempotent migration, or this is not applicable.
 - [ ] UI changes have been checked at 375px wide, or this is not applicable.

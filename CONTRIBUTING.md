@@ -96,10 +96,19 @@ Keep each PR to one issue or one coherent outcome. Aim for about 400 changed
 lines excluding tests where practical; this is a review aid, not a hard limit.
 Explain larger changes and split independent work where useful.
 
-Fill in the [PR template](.github/pull_request_template.md). Link the issue;
-use `Closes #<number>` only if the PR fulfils it. Resolve review comments and
-keep the branch ready as upstream changes. When concurrent PRs change the schema,
-check their migration order and compatibility before final review.
+Fill in the [PR template](.github/pull_request_template.md) and link the issue
+in the PR description. If the PR fulfils the issue, **add `Closes #<number>`
+before merge** so GitHub closes it when the PR merges into `main`. Use a
+separate closing keyword for each issue the PR fulfils. If work remains on
+the issue, use `Refs #<number>` and say what remains.
+
+Before merging a PR that fulfils an issue, verify that the issue appears in
+the PR's **Development** section. GitHub explains how to
+[link a PR to an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue).
+
+Resolve review comments and keep the branch ready as upstream changes. When
+concurrent PRs change the schema, check their migration order and compatibility
+before final review.
 
 ### Show how you verified the change
 
