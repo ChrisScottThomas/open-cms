@@ -1,7 +1,7 @@
 name: Mobile browser checks
 
 on:
-  pull_request:
+  workflow_call:
   push:
     branches: [main]
   workflow_dispatch:
@@ -31,7 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ inputs.ref || github.ref }}
+          ref: ${{ inputs.ref || github.sha }}
           persist-credentials: false
       - uses: astral-sh/setup-uv@v7
         with:

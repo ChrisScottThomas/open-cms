@@ -16,8 +16,8 @@ raising a pull request, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 The reasoning behind these choices is recorded in [ADR-010](adrs/010-uv-and-automated-quality-gates.md).
 
-The same checks run locally (pre-commit) and remotely (CI), so a clean local
-run should mean a green pull request.
+Local hooks and CI share the same lint, test and hygiene tools. CI selects
+checks based on the PR's changed files and also runs GitHub-specific checks.
 
 ## Setup
 
@@ -96,8 +96,8 @@ them and commit again. Run all hooks on demand with:
 uv run pre-commit run --all-files
 ```
 
-Hooks can be bypassed with `--no-verify`, but CI runs the same checks and will
-fail the pull request.
+Hooks can be bypassed with `--no-verify`. CI still runs the checks that apply
+to the pull request.
 
 ### Running tools directly
 
@@ -123,14 +123,15 @@ code; add an ignore only with a reason.
 | Job | What it does |
 | --- | --- |
 | Lockfile up to date | `uv lock --check` — fails if `uv.lock` is stale |
-| Lint & format | `uv sync --locked`, `ruff check`, `ruff format --check`, hygiene hooks |
+| Lint & format | `uv sync --locked`, `ruff check`, `ruff format --check` |
 | Tests | `uv sync --locked`, `pytest` |
+| File hygiene | Runs the repository's pre-commit hygiene hooks |
 | Conventional PR title | PR titles must follow Conventional Commits |
 
 `--locked` makes CI fail rather than silently re-resolve, so CI always tests
 exactly what is in `uv.lock`.
 
-### `security.yml` — pull requests, pushes to `main`, and weekly (Monday)
+### `security.yml` — called by PR validation, runs on `main` and weekly (Monday)
 
 | Job | What it does |
 | --- | --- |
@@ -147,8 +148,14 @@ GitHub Actions; monthly for the Docker base image. Dependabot updates
 ### Merge enforcement
 
 [ADR-013](adrs/013-pull-request-merge-enforcement.md) describes the proposed
-required checks, review rule and rollout. Current workflows do not build the
-local development Docker image listed in ADR-010.
+required checks, review rule and rollout. Open the **PR validation** check
+summary in **CI** to see which checks ran and why. A documentation-only PR runs
+documentation tests, link checks, file hygiene, secret scanning and PR title
+validation. The documentation allowlist covers `README.md`, `CONTRIBUTING.md`,
+`GLOSSARY.md`, Markdown under `docs/` and supported images under `docs/images/`.
+All other PRs run the full suite, with the dependency audit still report-only.
+Current workflows do not build the local development Docker image listed in
+ADR-010.
 
 ### Recurring validation failures
 
@@ -168,9 +175,9 @@ The separate [browser-testing guide](browser-testing.md) covers the locked
 Playwright/pytest suite, temporary local server and fictional fixtures. Run
 `uv run --group browser pytest -c pytest-browser.ini -q` after installing managed
 Chromium as described there. The ordinary `uv run pytest -q` suite remains
-independent and does not launch a browser. The **Mobile browser checks** Actions
-workflow runs the same browser command on PRs and supports manual runs after it
-is registered on the default branch. Review its screenshots as well as assertions.
+independent and does not launch a browser. **CI** calls **Mobile browser checks**
+for PRs that need the full suite. The browser workflow also runs on pushes to
+`main` and supports manual runs. Review its screenshots as well as assertions.
 
 ## Docker
 
