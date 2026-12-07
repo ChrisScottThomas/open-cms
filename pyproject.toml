@@ -62,7 +62,8 @@ ignore = [
 
 [tool.ruff.lint.per-file-ignores]
 "tests/**" = ["S105", "S106", "S107", "S108", "S311", "S608"]
-"browser_tests/**" = ["S105", "S106", "S107", "S108", "S311", "S608"]
+# Fictional worker/session credentials exist only in the isolated browser-test app.
+"browser_tests/**" = ["S105"]
 # Column names come from constants, never user input; values are bound parameters.
 "app/migrations.py" = ["S608"]
 # Documented dev-only sentinels, rejected in production by app.security.config_guard.
