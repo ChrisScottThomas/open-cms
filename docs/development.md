@@ -157,6 +157,18 @@ All other PRs run the full suite, with the dependency audit still report-only.
 Current workflows do not build the local development Docker image listed in
 ADR-010.
 
+### Recurring validation failures
+
+PR failures stay on the PR. The recurring failure workflow looks at failed
+CI, browser and security runs on `main`, including scheduled security runs.
+It identifies a failure by workflow, job and first failed step. If there is
+no failed step, it uses the job failure itself.
+
+A matching failure in two distinct runs triggers an issue with
+`needs-triage`. Two runs can test the same commit. Retrying a run counts once.
+The workflow uses the available Actions history for earlier occurrences.
+It links the run and revision and adds later occurrences to the same issue.
+
 ## Browser tests at phone width
 
 The separate [browser-testing guide](browser-testing.md) covers the locked
