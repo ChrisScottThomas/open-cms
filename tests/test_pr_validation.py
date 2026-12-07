@@ -43,6 +43,8 @@ def test_only_applicable_jobs_are_required(mode):
     summary, passed = evaluate_checks(results(mode))
     assert passed
     assert "Chromium at 375px" in summary
+    audit_status = "not applicable" if mode == "docs" else "success"
+    assert f"| Dependency audit | {audit_status} |" in summary
     assert ("not applicable" in summary) == (mode == "docs")
 
 
@@ -66,9 +68,15 @@ def test_failed_classification_blocks_validation():
     assert "| Chromium at 375px | applicability undetermined |" in summary
 
 
-def test_audit_failure_is_reported_without_blocking_validation():
+@pytest.mark.parametrize("result", ["failure", "cancelled", "skipped", None])
+def test_unsuccessful_dependency_audit_blocks_full_validation(result):
     needs = results("full")
-    needs["dependency-audit"]["outputs"] = {"audit-outcome": "failure"}
+    if result is None:
+        del needs["dependency-audit"]
+    else:
+        needs["dependency-audit"]["result"] = result
+
     summary, passed = evaluate_checks(needs)
-    assert passed
-    assert "Dependency audit | failure (report-only)" in summary
+
+    assert not passed
+    assert f"| Dependency audit | {result or 'missing'} |" in summary
