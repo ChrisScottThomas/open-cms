@@ -27,8 +27,10 @@ when CI cannot determine which checks apply.
 Use an explicit allowlist for documentation-only changes. Those PRs run
 documentation tests, including link checks, file hygiene, Secret scan and
 Conventional PR title. Other PRs also run lockfile, lint and format, Python
-tests, Chromium at 375px and both CodeQL jobs. Keep Dependency audit
-report-only for those PRs and track the work needed to make it blocking.
+tests, Chromium at 375px, both CodeQL jobs and the dependency audit.
+The dependency audit is required for these PRs following the clean
+[baseline](../development.md#dependency-audit-baseline) recorded for
+[#66](https://github.com/Mastek4Good/open-cms/issues/66).
 Run full validation on pushes to `main` and retain scheduled security checks.
 AWS delivery belongs to the separate deployment repository.
 
