@@ -5,10 +5,12 @@ they support, their interactions and follow-up actions.
 
 ## Language
 
-**Case**  
+### Case
+
 The record a worker opens to see a person's details, support history and
 follow-up actions.
 
-**Project**  
+### Project
+
 The Simon on the Streets programme recorded on a **Case**. The current choices
 are Core, Settled and EU.
