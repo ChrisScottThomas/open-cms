@@ -135,9 +135,21 @@ exactly what is in `uv.lock`.
 
 | Job | What it does |
 | --- | --- |
-| Dependency audit | `pip-audit` over the locked runtime dependencies. **Report-only** (`continue-on-error`) until currently known advisories are resolved; remove that line to make it blocking |
+| Dependency audit | `pip-audit` over the locked runtime dependencies. A failure blocks full PR validation |
 | CodeQL | static analysis for Python and JavaScript/TypeScript (vendored code excluded) |
 | Secret scan | the gitleaks CLI (MIT) over the full git history, version pinned and checksum verified. Known false positives are listed by fingerprint in `.gitleaksignore` |
+
+### Dependency audit baseline
+
+On 7 December 2026, the [security run on `main`](https://github.com/Mastek4Good/open-cms/actions/runs/47852989728/job/146746321787)
+at revision `fc5eb3e` reported no known vulnerabilities in the locked runtime
+dependencies. The lockfile last changed in commit `26e0f3a`. The baseline
+required no dependency changes or exceptions for
+[#66](https://github.com/Mastek4Good/open-cms/issues/66).
+
+In a controlled local check, `pip-audit` reported an advisory from a fictional
+PyPI response and exited with status 1. The PR validation tests verify that a
+failed audit blocks full validation and that documentation-only PRs skip it.
 
 ### Dependabot
 
@@ -153,7 +165,7 @@ summary in **CI** to see which checks ran and why. A documentation-only PR runs
 documentation tests, link checks, file hygiene, secret scanning and PR title
 validation. The documentation allowlist covers `README.md`, `CONTRIBUTING.md`,
 `GLOSSARY.md`, Markdown under `docs/` and supported images under `docs/images/`.
-All other PRs run the full suite, with the dependency audit still report-only.
+All other PRs run the full suite, including the required dependency audit.
 Current workflows do not build the local development Docker image listed in
 ADR-010.
 

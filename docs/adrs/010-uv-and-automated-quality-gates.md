@@ -55,7 +55,12 @@ The only third-party code involved is what is already locked as a dev dependency
 
 ### Deliberate choices
 
-- **`pip-audit` is report-only** (`continue-on-error`) until the advisories against the currently pinned `cryptography` and `pytest` versions are resolved. Making it blocking now would fail every PR for reasons unrelated to the change. It should be made blocking once the pins are updated.
+- **`pip-audit` initially ran in report-only mode** because the pinned
+  `cryptography` and `pytest` versions had known advisories.
+  [Issue #66](https://github.com/Mastek4Good/open-cms/issues/66) makes the
+  runtime audit blocking after a clean
+  [baseline](../development.md#dependency-audit-baseline), wherever the
+  [PR validation policy](013-pull-request-merge-enforcement.md) runs it.
 - **Conventional Commits** are required so history is readable and changelogs can be generated later.
 - **The pre-push hook runs the whole suite** (about 90 seconds). That is slow, but it is the last local check before CI and keeps broken pushes off shared branches.
 - **No type checker yet.** The codebase has little annotation; adding mypy or pyright now would produce noise rather than signal. Revisit as annotations grow.
@@ -79,7 +84,6 @@ The only third-party code involved is what is already locked as a dev dependency
 
 **Follow-ups**
 
-- Make `pip-audit` blocking once the known advisories are cleared.
 - Require the CI jobs as branch protection on `main` in repository settings.
 - Consider a type checker and a coverage floor.
 

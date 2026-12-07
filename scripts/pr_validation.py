@@ -24,6 +24,7 @@ FULL_REQUIRED = {
     "test": "Tests (Python 3.13)",
     "browser": "Chromium at 375px",
     "codeql": "CodeQL (Python and JavaScript/TypeScript)",
+    "dependency-audit": "Dependency audit",
 }
 
 
@@ -76,7 +77,7 @@ def evaluate_checks(checks: dict[str, Check]) -> tuple[str, bool]:
         passed &= result == "success"
 
     if not classified:
-        for name in ("Documentation tests and links", *FULL_REQUIRED.values(), "Dependency audit"):
+        for name in ("Documentation tests and links", *FULL_REQUIRED.values()):
             lines.append(f"| {name} | applicability undetermined |")
         return "\n".join(lines) + "\n", False
 
@@ -92,10 +93,6 @@ def evaluate_checks(checks: dict[str, Check]) -> tuple[str, bool]:
         lines.append(f"| {name} | {result} |")
         passed &= docs_only or result == "success"
 
-    audit = checks.get("dependency-audit", {})
-    audit_result = audit.get("outputs", {}).get("audit-outcome") or audit.get("result", "missing")
-    audit_status = "not applicable" if docs_only else f"{audit_result} (report-only)"
-    lines.append(f"| Dependency audit | {audit_status} |")
     return "\n".join(lines) + "\n", passed
 
 

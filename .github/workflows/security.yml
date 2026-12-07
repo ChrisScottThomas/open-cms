@@ -7,10 +7,6 @@ on:
         description: Security check to run in the PR validation workflow
         required: true
         type: string
-    outputs:
-      audit-outcome:
-        description: Outcome of the report-only dependency audit
-        value: ${{ jobs.dependency-audit.outputs.audit-outcome }}
   push:
     branches: [main]
   schedule:
@@ -22,23 +18,17 @@ permissions:
 jobs:
   dependency-audit:
     if: ${{ github.event_name != 'pull_request' || inputs.check == 'dependency-audit' }}
-    outputs:
-      audit-outcome: ${{ steps.audit.outcome }}
     name: Dependency audit
     permissions:
       contents: read
     runs-on: ubuntu-latest
-    # Report-only until the currently pinned cryptography/pytest advisories are
-    # resolved; remove this line to make it a blocking check.
-    continue-on-error: true
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v7
       - name: Audit locked runtime dependencies
-        id: audit
         run: |
           uv export --frozen --no-dev --no-emit-project --no-hashes -o "$RUNNER_TEMP/requirements.txt"
-          uvx pip-audit -r "$RUNNER_TEMP/requirements.txt" --no-deps --disable-pip
+          uv run --locked pip-audit -r "$RUNNER_TEMP/requirements.txt" --no-deps --disable-pip
 
   codeql:
     if: ${{ github.event_name != 'pull_request' || inputs.check == 'codeql' }}
