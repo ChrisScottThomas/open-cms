@@ -87,10 +87,11 @@ hide with retries or ignored exit codes.
 
 ## GitHub Actions
 
-The **Mobile browser checks** workflow runs on PRs and pushes to main. It uses
-the same locked group, configuration and command as local development. The
-artifact name includes the actual checked-out SHA, viewport, run ID and attempt;
-artifacts are retained for 14 days and uploaded after failed tests too.
+**CI** calls **Mobile browser checks** for PRs outside the documentation-only
+allowlist. The browser workflow also runs on pushes to `main`. It uses the same
+locked group, configuration and command as local development. The artifact name
+includes the actual checked-out SHA, viewport, run ID and attempt. Actions keeps
+artifacts for 14 days and uploads them after failed tests too.
 
 After the workflow exists on the default branch, maintainers can select
 **Actions → Mobile browser checks → Run workflow**. Choose the workflow branch;
