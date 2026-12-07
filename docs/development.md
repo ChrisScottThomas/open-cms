@@ -125,7 +125,6 @@ code; add an ignore only with a reason.
 | Lockfile up to date | `uv lock --check` — fails if `uv.lock` is stale |
 | Lint & format | `uv sync --locked`, `ruff check`, `ruff format --check`, hygiene hooks |
 | Tests | `uv sync --locked`, `pytest` |
-| Docker build | builds the development image (does not push) |
 | Conventional PR title | PR titles must follow Conventional Commits |
 
 `--locked` makes CI fail rather than silently re-resolve, so CI always tests
@@ -145,10 +144,11 @@ Weekly pull requests for Python dependencies (uv, grouped into one PR) and
 GitHub Actions; monthly for the Docker base image. Dependabot updates
 `uv.lock` too, so these PRs go through the same CI.
 
-### Suggested branch protection
+### Merge enforcement
 
-In repository settings, require the CI jobs (Lockfile, Lint & format, Tests,
-Docker build, PR title) to pass before merging to `main`.
+[ADR-013](adrs/013-pull-request-merge-enforcement.md) describes the proposed
+required checks, review rule and rollout. Current workflows do not build the
+local development Docker image listed in ADR-010.
 
 ## Browser tests at phone width
 
