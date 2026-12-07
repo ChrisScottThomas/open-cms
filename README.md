@@ -47,6 +47,9 @@ Please refer to `docs/architecture.md` for the full system architecture.
 
 ## Contributing
 
+For optional shared coding-assistant tooling, see the
+[agent skill guide](docs/agent-workflow.md).
+
 Coding assistants follow [AGENTS.md](AGENTS.md). The
 [migration record](docs/migration/README.md) maps existing contributions and
 records the development cutover. The demo URL is changing; a temporary delivery
