@@ -43,6 +43,9 @@ the run and revision.
 
 ## Rollout
 
+See the [merge rule rehearsal](../merge-rule-rehearsal.md) for the evidence and
+activation steps.
+
 Identify who can approve, including for a maintainer's own PR. Rehearse with
 one agreed issue and a PR from a contributor fork. Verify that a failed check
 is visible, a corrected revision goes green, the evidence is easy to find,
