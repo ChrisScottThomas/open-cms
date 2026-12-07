@@ -122,12 +122,25 @@ invoke the project's `to-spec`; inspect the resulting draft and test seam. For
 with a supplied local spec and explicit fixed-point revision. Keep the exercise
 local; do not claim live issues, post test comments, merge or deploy.
 
-This walkthrough validates discovery and workflow use, not a deterministic model
-answer. In this change, the Codex walkthrough produced a local three-stage routing
-plan and read the project `ask-matt`, `to-spec`, `implement` and `code-review`
-resources. It made no file changes or external writes. This was not a full feature
-implementation or two-reviewer execution; those remain checks for real work. Record the exact client/version, chosen project-skill path, prompt and
-result in a PR. The pinned release's full catalogue is retained in
+This walkthrough validates discovery and invocation, not a deterministic model
+answer. Codex CLI 0.174.0 first ran the project `ask-matt` as a read-only routing
+check. Three separate explicit project-skill invocations then used a disposable
+fictional CLI label fixture and an already-agreed command/stdout seam:
+
+| Explicit skill | Observed output | Scope limit |
+| --- | --- | --- |
+| `$to-spec` | A local draft with all seven specification sections, including the exact fictional stdout contract and tests. | No tracker publication or file edits. |
+| `$implement` | Inspection of the fixture and a plan for the failing subprocess test, minimal fix, checks, commit and review sequence. | Dry run only; no test execution, edits or commits. |
+| `$code-review` | Review of the actual fixture diff against a supplied local base/spec; the read-only CLI probe exposed the blank label, with Standards and Spec reports kept separate. | One client/session for this onboarding probe, with the independent-review limitation explicitly disclosed. |
+
+Each result identified its pinned project skill under `.agents/skills`; the
+fixture remained unchanged by these invocations. No GitHub writes, global
+configuration changes or application changes occurred. This verifies that the
+installed commands can be explicitly invoked. It does not claim that the dry-run
+implementation or single-client review completed a production lifecycle. Real
+changes still require actual tests, commits and the intended independent review.
+Record the client/version, selected project-skill path, prompt and observed limits
+when repeating a walkthrough. The pinned release's full catalogue is retained in
 [the upstream manifest](agents/mattpocock-release.json).
 
 ## Updates and troubleshooting
