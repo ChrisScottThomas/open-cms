@@ -29,6 +29,8 @@ jobs:
         run: |
           uv export --frozen --no-dev --no-emit-project --no-hashes -o "$RUNNER_TEMP/requirements.txt"
           uvx pip-audit -r "$RUNNER_TEMP/requirements.txt" --no-deps --disable-pip
+          echo 'Simulated audit failure for fork rehearsal (temporary)'
+          exit 1
 
   codeql:
     if: ${{ github.event_name != 'pull_request' || inputs.check == 'codeql' }}
