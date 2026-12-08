@@ -1,0 +1,901 @@
+{
+  "destination/branches.json": [
+    {
+      "path": "",
+      "before": [
+        {
+          "name": "dependabot/uv/python-deps-94860f5508",
+          "commit": {
+            "sha": "f27a36b77cc24c16158237a1c223994eb42f5de5",
+            "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/f27a36b77cc24c16158237a1c223994eb42f5de5"
+          },
+          "protected": false,
+          "protection": {
+            "enabled": false,
+            "required_status_checks": {
+              "enforcement_level": "off",
+              "contexts": [],
+              "checks": []
+            }
+          },
+          "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/dependabot/uv/python-deps-94860f5508/protection"
+        },
+        {
+          "name": "feat/accessibility-scanning",
+          "commit": {
+            "sha": "14b8bf097b030e5bb15481287165a5c2604736d3",
+            "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/14b8bf097b030e5bb15481287165a5c2604736d3"
+          },
+          "protected": false,
+          "protection": {
+            "enabled": false,
+            "required_status_checks": {
+              "enforcement_level": "off",
+              "contexts": [],
+              "checks": []
+            }
+          },
+          "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/feat/accessibility-scanning/protection"
+        },
+        {
+          "name": "fix/note-content-redos",
+          "commit": {
+            "sha": "e9f9b4f2b15b990f8287ed2f27d2a7c8bf85e5a9",
+            "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/e9f9b4f2b15b990f8287ed2f27d2a7c8bf85e5a9"
+          },
+          "protected": false,
+          "protection": {
+            "enabled": false,
+            "required_status_checks": {
+              "enforcement_level": "off",
+              "contexts": [],
+              "checks": []
+            }
+          },
+          "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/fix/note-content-redos/protection"
+        },
+        {
+          "name": "fix/transcribe-audio-extension",
+          "commit": {
+            "sha": "cbb0b128579331da0b94093601f7cee8c8ddd55d",
+            "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/cbb0b128579331da0b94093601f7cee8c8ddd55d"
+          },
+          "protected": false,
+          "protection": {
+            "enabled": false,
+            "required_status_checks": {
+              "enforcement_level": "off",
+              "contexts": [],
+              "checks": []
+            }
+          },
+          "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/fix/transcribe-audio-extension/protection"
+        },
+        {
+          "name": "main",
+          "commit": {
+            "sha": "76bb9406a698e8ff2bca83f6967f6231999bd130",
+            "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/76bb9406a698e8ff2bca83f6967f6231999bd130"
+          },
+          "protected": true,
+          "protection": {
+            "enabled": false,
+            "required_status_checks": {
+              "enforcement_level": "off",
+              "contexts": [],
+              "checks": []
+            }
+          },
+          "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/main/protection"
+        }
+      ],
+      "after": [
+        {
+          "name": "dependabot/uv/python-deps-94860f5508",
+          "commit": {
+            "sha": "f27a36b77cc24c16158237a1c223994eb42f5de5",
+            "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/f27a36b77cc24c16158237a1c223994eb42f5de5"
+          },
+          "protected": false,
+          "protection": {
+            "enabled": false,
+            "required_status_checks": {
+              "enforcement_level": "off",
+              "contexts": [],
+              "checks": []
+            }
+          },
+          "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/dependabot/uv/python-deps-94860f5508/protection"
+        },
+        {
+          "name": "feat/accessibility-scanning",
+          "commit": {
+            "sha": "14b8bf097b030e5bb15481287165a5c2604736d3",
+            "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/14b8bf097b030e5bb15481287165a5c2604736d3"
+          },
+          "protected": false,
+          "protection": {
+            "enabled": false,
+            "required_status_checks": {
+              "enforcement_level": "off",
+              "contexts": [],
+              "checks": []
+            }
+          },
+          "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/feat/accessibility-scanning/protection"
+        },
+        {
+          "name": "fix/note-content-redos",
+          "commit": {
+            "sha": "e9f9b4f2b15b990f8287ed2f27d2a7c8bf85e5a9",
+            "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/e9f9b4f2b15b990f8287ed2f27d2a7c8bf85e5a9"
+          },
+          "protected": false,
+          "protection": {
+            "enabled": false,
+            "required_status_checks": {
+              "enforcement_level": "off",
+              "contexts": [],
+              "checks": []
+            }
+          },
+          "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/fix/note-content-redos/protection"
+        },
+        {
+          "name": "fix/transcribe-audio-extension",
+          "commit": {
+            "sha": "cbb0b128579331da0b94093601f7cee8c8ddd55d",
+            "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/cbb0b128579331da0b94093601f7cee8c8ddd55d"
+          },
+          "protected": false,
+          "protection": {
+            "enabled": false,
+            "required_status_checks": {
+              "enforcement_level": "off",
+              "contexts": [],
+              "checks": []
+            }
+          },
+          "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/fix/transcribe-audio-extension/protection"
+        },
+        {
+          "name": "main",
+          "commit": {
+            "sha": "ef0c9151ce24458cc74b7e6f8d1a2cb7dc9c7254",
+            "url": "https://api.github.com/repos/Mastek4Good/open-cms/commits/ef0c9151ce24458cc74b7e6f8d1a2cb7dc9c7254"
+          },
+          "protected": true,
+          "protection": {
+            "enabled": false,
+            "required_status_checks": {
+              "enforcement_level": "off",
+              "contexts": [],
+              "checks": []
+            }
+          },
+          "protection_url": "https://api.github.com/repos/Mastek4Good/open-cms/branches/main/protection"
+        }
+      ]
+    }
+  ],
+  "destination/issue-39.json": [
+    {
+      "path": "/closed_at",
+      "before": null,
+      "after": "2026-12-06T14:32:46Z"
+    },
+    {
+      "path": "/closed_by",
+      "before": null,
+      "after": {
+        "login": "ChrisScottThomas",
+        "id": 47419381,
+        "node_id": "MDQ6VXNlcjQ3NDE5Mzgx",
+        "avatar_url": "https://avatars.githubusercontent.com/u/47419381?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ChrisScottThomas",
+        "html_url": "https://github.com/ChrisScottThomas",
+        "followers_url": "https://api.github.com/users/ChrisScottThomas/followers",
+        "following_url": "https://api.github.com/users/ChrisScottThomas/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ChrisScottThomas/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ChrisScottThomas/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ChrisScottThomas/subscriptions",
+        "organizations_url": "https://api.github.com/users/ChrisScottThomas/orgs",
+        "repos_url": "https://api.github.com/users/ChrisScottThomas/repos",
+        "events_url": "https://api.github.com/users/ChrisScottThomas/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ChrisScottThomas/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    {
+      "path": "/state",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "path": "/state_reason",
+      "before": null,
+      "after": "completed"
+    },
+    {
+      "path": "/status/category",
+      "before": "backlog",
+      "after": "completed"
+    },
+    {
+      "path": "/status/id",
+      "before": 2,
+      "after": 5
+    },
+    {
+      "path": "/status/name",
+      "before": "Backlog",
+      "after": "Done"
+    },
+    {
+      "path": "/updated_at",
+      "before": "2026-12-06T13:28:51Z",
+      "after": "2026-12-06T14:32:46Z"
+    }
+  ],
+  "destination/issue-40.json": {
+    "new_record": {
+      "number": 40,
+      "title": "chore: establish migration guidance and rehearsal baseline",
+      "html_url": "https://github.com/Mastek4Good/open-cms/pull/40",
+      "state": "closed",
+      "body": "## Summary\n\nPrepare the baseline for #39 before recreating feature contributions. Reconcile both main histories and retain source PR #44's original commit and authorship. Consolidate its guidance with #37 and destination uv conventions. Keep accepted destination ADR-010, preserve source continuity as ADR-011, and leave cutover ADR-012 proposed.\n\n```text\nAGENTS.md / CLAUDE.md     shared agent instructions\nCONTRIBUTING.md / .github contribution workflow and PR checklist\ndocs/adrs/011\u2013012         continuity record and proposed cutover\ndocs/migration/           inventory, mapping, runbook and Slack draft\nscripts/migration_*       read-only metadata and Git rehearsal tools\n```\n\nThis preparation slice does not complete #39. It maps 25 parked destination SOTS issues and identifies missing SOTS-26. It retains 14 active source PR heads including four drafts, plus destination-only work. Replacements, contribution conflict resolution, claims/state updates, host evidence and cutover remain pending. Neither main branch nor the deployment has changed. Do not close #39 or source PRs on this basis.\n\n## Evidence\n\n- **Before:** separate main histories, conflicting contribution guidance and ADR numbers, no committed migration ledger.\n  **After:** original main tips and source #44 are ancestors; destination dependencies/security/CI remain intact; inventory and merge previews are recorded under `docs/migration/2026-12-06/`.\n- `uv sync --locked` succeeded, Python 3.13.7. Final suite: **324 passed**, three existing SQLAlchemy deprecation warnings. Five CLI integration checks cover paginated metadata, drafts, missing requirements and protective failure paths.\n- Ruff lint/format, lockfile, documentation links, diff and hygiene checks passed. Independent Standards and Spec reviews have zero unresolved findings within this slice; fixes are committed on top.\n- Recovery bundle verified and restored into a disposable mirror; branch/tag/PR tips matched. Temporary local bundle storage must become durable before execution.\n- No runtime/UI changes. Remote CI, Docker, CodeQL, dependency audit, full secret scan and operator-observed host continuity remain unverified here. Phone-width checks remain required for feature reconciliation.\n\n## Merge Danger\n\n**Door:** two-way\n\nGuidance and tooling can be reverted through ordinary PRs. Preserve ancestry when merging this history-reconciliation baseline; squashing would remove the ancestry evidence needed for contribution migration.\n\n**Blast Radius:** contributors\n\nEstablishes the shared review baseline and contribution guidance. Final merge requires explicit maintainer authority. Cutover still requires the deployed SHA/update mechanism, an agreed delivery route or accepted gap with owner/review date, authorised source notices and the Slack sender/channel. The continuity constraint remains in force.\n\nAI assistance: Codex collected evidence, reconciled histories and guidance, wrote tooling and integration checks, ran validation and independent standards/spec reviews. The contributor confirmed demo ownership and Slack communications; deployment facts remain explicitly pending.\n",
+      "draft": false
+    }
+  },
+  "destination/pull-1.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-2.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-29.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    },
+    {
+      "path": "/head/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-3.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    },
+    {
+      "path": "/head/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-30.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    },
+    {
+      "path": "/head/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-31.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    },
+    {
+      "path": "/head/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-32.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    },
+    {
+      "path": "/head/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-33.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    },
+    {
+      "path": "/head/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-34.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    },
+    {
+      "path": "/head/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-35.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    },
+    {
+      "path": "/head/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-36.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    },
+    {
+      "path": "/head/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-37.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    },
+    {
+      "path": "/head/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-38.json": [
+    {
+      "path": "/base/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/base/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/base/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    },
+    {
+      "path": "/head/repo/forks",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/forks_count",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/head/repo/open_issues",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/open_issues_count",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "path": "/head/repo/pushed_at",
+      "before": "2026-11-26T06:16:17Z",
+      "after": "2026-12-06T14:32:44Z"
+    }
+  ],
+  "destination/pull-40.json": {
+    "new_record": {
+      "number": 40,
+      "title": "chore: establish migration guidance and rehearsal baseline",
+      "html_url": "https://github.com/Mastek4Good/open-cms/pull/40",
+      "state": "closed",
+      "body": "## Summary\n\nPrepare the baseline for #39 before recreating feature contributions. Reconcile both main histories and retain source PR #44's original commit and authorship. Consolidate its guidance with #37 and destination uv conventions. Keep accepted destination ADR-010, preserve source continuity as ADR-011, and leave cutover ADR-012 proposed.\n\n```text\nAGENTS.md / CLAUDE.md     shared agent instructions\nCONTRIBUTING.md / .github contribution workflow and PR checklist\ndocs/adrs/011\u2013012         continuity record and proposed cutover\ndocs/migration/           inventory, mapping, runbook and Slack draft\nscripts/migration_*       read-only metadata and Git rehearsal tools\n```\n\nThis preparation slice does not complete #39. It maps 25 parked destination SOTS issues and identifies missing SOTS-26. It retains 14 active source PR heads including four drafts, plus destination-only work. Replacements, contribution conflict resolution, claims/state updates, host evidence and cutover remain pending. Neither main branch nor the deployment has changed. Do not close #39 or source PRs on this basis.\n\n## Evidence\n\n- **Before:** separate main histories, conflicting contribution guidance and ADR numbers, no committed migration ledger.\n  **After:** original main tips and source #44 are ancestors; destination dependencies/security/CI remain intact; inventory and merge previews are recorded under `docs/migration/2026-12-06/`.\n- `uv sync --locked` succeeded, Python 3.13.7. Final suite: **324 passed**, three existing SQLAlchemy deprecation warnings. Five CLI integration checks cover paginated metadata, drafts, missing requirements and protective failure paths.\n- Ruff lint/format, lockfile, documentation links, diff and hygiene checks passed. Independent Standards and Spec reviews have zero unresolved findings within this slice; fixes are committed on top.\n- Recovery bundle verified and restored into a disposable mirror; branch/tag/PR tips matched. Temporary local bundle storage must become durable before execution.\n- No runtime/UI changes. Remote CI, Docker, CodeQL, dependency audit, full secret scan and operator-observed host continuity remain unverified here. Phone-width checks remain required for feature reconciliation.\n\n## Merge Danger\n\n**Door:** two-way\n\nGuidance and tooling can be reverted through ordinary PRs. Preserve ancestry when merging this history-reconciliation baseline; squashing would remove the ancestry evidence needed for contribution migration.\n\n**Blast Radius:** contributors\n\nEstablishes the shared review baseline and contribution guidance. Final merge requires explicit maintainer authority. Cutover still requires the deployed SHA/update mechanism, an agreed delivery route or accepted gap with owner/review date, authorised source notices and the Slack sender/channel. The continuity constraint remains in force.\n\nAI assistance: Codex collected evidence, reconciled histories and guidance, wrote tooling and integration checks, ran validation and independent standards/spec reviews. The contributor confirmed demo ownership and Slack communications; deployment facts remain explicitly pending.\n",
+      "draft": false,
+      "merged_at": "2026-12-06T14:32:44Z",
+      "merge_commit_sha": "ef0c9151ce24458cc74b7e6f8d1a2cb7dc9c7254",
+      "head": {
+        "sha": "59b42cebd6adcdd7decb5e67dd2d45fcd1c9a497",
+        "ref": "migration/issue-39-rehearsal",
+        "label": "ChrisScottThomas:migration/issue-39-rehearsal"
+      },
+      "base": {
+        "sha": "76bb9406a698e8ff2bca83f6967f6231999bd130",
+        "ref": "main",
+        "label": "Mastek4Good:main"
+      }
+    }
+  }
+}
