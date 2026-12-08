@@ -250,3 +250,6 @@ docker-compose.prod.yml
 # macOS
 .DS_Store
 !.env.production.example
+
+# Browser-test screenshots, traces and synthetic fixture evidence
+/browser-artifacts/

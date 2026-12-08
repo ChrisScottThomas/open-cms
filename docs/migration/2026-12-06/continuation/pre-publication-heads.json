@@ -1,0 +1,98 @@
+{
+  "recorded_at": "2026-12-06 14:54:25 UTC",
+  "scope": "Read-only PR-head comparison during local preparation; repeat before publication.",
+  "source": [
+    {
+      "number": 44,
+      "head": "3d83e9df3f5d106ff81802b17ade4a0b6729a8f8",
+      "draft": false,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/44"
+    },
+    {
+      "number": 43,
+      "head": "2df3ebba6dfbaeb57e175f2b530ee96f5f95b3ca",
+      "draft": true,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/43"
+    },
+    {
+      "number": 42,
+      "head": "abaf4984dd88267c1d873be135d5266589a04eb8",
+      "draft": false,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/42"
+    },
+    {
+      "number": 41,
+      "head": "cb22894745674d166dd7aa2014119d1bdac6b3a2",
+      "draft": true,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/41"
+    },
+    {
+      "number": 40,
+      "head": "e8c6721e69ae5b1212c67b8806887a805eb7de35",
+      "draft": false,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/40"
+    },
+    {
+      "number": 39,
+      "head": "d2b811badcd0fcffa73808f5ed0afd4c27ff4daa",
+      "draft": false,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/39"
+    },
+    {
+      "number": 38,
+      "head": "a0e1b5a352d8b62fbd02a8bc8dd39ef8130546d9",
+      "draft": false,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/38"
+    },
+    {
+      "number": 37,
+      "head": "e9fdf310dcc0957d487d0618243db0fdf7e158a7",
+      "draft": false,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/37"
+    },
+    {
+      "number": 36,
+      "head": "2af0de655c7b324d08af6222a164232762db47a1",
+      "draft": true,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/36"
+    },
+    {
+      "number": 34,
+      "head": "b11673e02116558d1db0f50b657075284c7a3e33",
+      "draft": false,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/34"
+    },
+    {
+      "number": 33,
+      "head": "984190466ba5906c599e8e34cb936c6d607c3e60",
+      "draft": false,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/33"
+    },
+    {
+      "number": 32,
+      "head": "ca79e76651fea2f89c26868e493fba0c04c2d054",
+      "draft": false,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/32"
+    },
+    {
+      "number": 31,
+      "head": "f81b8c091a8da2737e656110585e777b6c989777",
+      "draft": false,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/31"
+    },
+    {
+      "number": 30,
+      "head": "29bc8fcd919ff35192e8af8504ec42f3dc000d8c",
+      "draft": true,
+      "url": "https://github.com/enkaypeter/quick-capture/pull/30"
+    }
+  ],
+  "destination": [
+    {
+      "number": 38,
+      "head": "f27a36b77cc24c16158237a1c223994eb42f5de5",
+      "draft": false,
+      "url": "https://github.com/Mastek4Good/open-cms/pull/38"
+    }
+  ]
+}

@@ -1,0 +1,1316 @@
+{
+  "verified_at": "2026-12-06T15:06:18.789757+00:00",
+  "source_unchanged": true,
+  "source_issues_unchanged": 44,
+  "source_branches": [
+    {
+      "name": "feature/capture-case-notes-0.1",
+      "sha": "a7461d353fc5ff92d103cb2050aaf1adcfca3320"
+    },
+    {
+      "name": "feature/capture-case-notes-0.2",
+      "sha": "68e5110d1a8c4ab7a06b133f5a87081f56399054"
+    },
+    {
+      "name": "feature/capture-case-notes-0.3",
+      "sha": "54a645ce886caf8d0909282e56406f0d3578c224"
+    },
+    {
+      "name": "main",
+      "sha": "1ed1d3182162a377ddebb1902d09173043fd7ed0"
+    },
+    {
+      "name": "refactor/move-to-mvc",
+      "sha": "f596cc1ed99a4fd1a775f067dda3f799ed31cda2"
+    }
+  ],
+  "source_tags": [
+    {
+      "name": "v0.6.0",
+      "sha": "4fb330264696377230c78fa57c038671f2b137f7"
+    },
+    {
+      "name": "v0.5.0",
+      "sha": "471a53c1122f769d4118f3763c470b621bf41d23"
+    },
+    {
+      "name": "v0.4.0",
+      "sha": "471a53c1122f769d4118f3763c470b621bf41d23"
+    },
+    {
+      "name": "v0.3.0",
+      "sha": "54a645ce886caf8d0909282e56406f0d3578c224"
+    }
+  ],
+  "destination_branches": [
+    {
+      "name": "dependabot/uv/python-deps-94860f5508",
+      "sha": "f27a36b77cc24c16158237a1c223994eb42f5de5"
+    },
+    {
+      "name": "feat/accessibility-scanning",
+      "sha": "14b8bf097b030e5bb15481287165a5c2604736d3"
+    },
+    {
+      "name": "fix/note-content-redos",
+      "sha": "e9f9b4f2b15b990f8287ed2f27d2a7c8bf85e5a9"
+    },
+    {
+      "name": "fix/transcribe-audio-extension",
+      "sha": "cbb0b128579331da0b94093601f7cee8c8ddd55d"
+    },
+    {
+      "name": "main",
+      "sha": "ef0c9151ce24458cc74b7e6f8d1a2cb7dc9c7254"
+    }
+  ],
+  "destination_tags": [
+    {
+      "name": "v0.6.0",
+      "sha": "4fb330264696377230c78fa57c038671f2b137f7"
+    },
+    {
+      "name": "v0.5.0",
+      "sha": "471a53c1122f769d4118f3763c470b621bf41d23"
+    },
+    {
+      "name": "v0.4.0",
+      "sha": "471a53c1122f769d4118f3763c470b621bf41d23"
+    },
+    {
+      "name": "v0.3.0",
+      "sha": "54a645ce886caf8d0909282e56406f0d3578c224"
+    }
+  ],
+  "record_pr": {
+    "url": "https://github.com/Mastek4Good/open-cms/pull/55",
+    "head": "b51ee2a91dc25041ab1eb8145004ac714e48423e"
+  },
+  "sots26": {
+    "number": 41,
+    "url": "https://github.com/Mastek4Good/open-cms/issues/41",
+    "state": "open"
+  },
+  "tracking_issue": {
+    "number": 39,
+    "url": "https://github.com/Mastek4Good/open-cms/issues/39",
+    "state": "open"
+  },
+  "baseline_workflows": [
+    {
+      "name": "Security",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47661482490"
+    },
+    {
+      "name": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47661482554"
+    }
+  ],
+  "result": "Published mappings, exact heads/drafts, states, labels, assignees and unique notices verified. Source and destination upstream branches/tags unchanged.",
+  "pulls": [
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/30",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/42",
+      "head": "6c0f30720559ac9cc8b58a73fcf5f253f31fb463",
+      "draft": true,
+      "check_counts": {
+        "success": 9
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146129435492"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664472009/job/146129189547"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664472009/job/146129189510"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664472009/job/146129189503"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664471931/job/146129189454"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664471931/job/146129189416"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664471931/job/146129189387"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664471931/job/146129189290"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664472009/job/146129189258"
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/31",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/43",
+      "head": "421b5354c43b08f64f8dc0bd6877ec0025b14d40",
+      "draft": false,
+      "check_counts": {
+        "success": 9
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146129380717"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664477388/job/146129205532"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664477388/job/146129205491"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664477388/job/146129205465"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664477242/job/146129205408"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664477242/job/146129205366"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664477242/job/146129205338"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664477388/job/146129205273"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664477242/job/146129205157"
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/32",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/44",
+      "head": "58304364ddd9609677bb67839e55f67a290d196b",
+      "draft": false,
+      "check_counts": {
+        "success": 9
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146129419625"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664482581/job/146129221158"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664482581/job/146129221029"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664482581/job/146129220962"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664482597/job/146129220901"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664482597/job/146129220813"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664482597/job/146129220712"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664482581/job/146129220692"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664482597/job/146129220558"
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/33",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/45",
+      "head": "c1d48de85e98eb684fc025bc75bdbc8363a98c4b",
+      "draft": false,
+      "check_counts": {
+        "success": 9
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146129552192"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664488915/job/146129239607"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664488867/job/146129239499"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664488915/job/146129239481"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664488915/job/146129239465"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664488867/job/146129239323"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664488867/job/146129239228"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664488915/job/146129239173"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664488867/job/146129239070"
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/34",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/46",
+      "head": "0fde28110772b10cd3ddc5f115b529c40de71794",
+      "draft": false,
+      "check_counts": {
+        "success": 9
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146129581997"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664495209/job/146129258042"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664495209/job/146129257932"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664495209/job/146129257912"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664495209/job/146129257731"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664494832/job/146129256980"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664494832/job/146129256910"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664494832/job/146129256905"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664494832/job/146129256595"
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/36",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/47",
+      "head": "f73398eb3b6087ac2cbaa91f801a70a4ea197562",
+      "draft": true,
+      "check_counts": {
+        "success": 9
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146129610717"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664501702/job/146129276848"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664501702/job/146129276847"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664501702/job/146129276841"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664501680/job/146129276818"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664501680/job/146129276813"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664501680/job/146129276780"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664501680/job/146129276455"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664501702/job/146129276449"
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/37",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/48",
+      "head": "5a60075cf8cd8fdba547eea6e88dfd20ed1e5f86",
+      "draft": false,
+      "check_counts": {
+        "success": 9
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146130051724"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664507682/job/146129294799"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664507797/job/146129294780"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664507682/job/146129294773"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664507682/job/146129294772"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664507797/job/146129294657"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664507682/job/146129294549"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664507797/job/146129294517"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664507797/job/146129294374"
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/38",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/49",
+      "head": "dffc815737013dbcc4f3637276de54a86ef83063",
+      "draft": false,
+      "check_counts": {
+        "success": 9
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146129712829"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664513071/job/146129311724"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664513071/job/146129311635"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664513071/job/146129311577"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664513071/job/146129311368"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664513049/job/146129311261"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664513049/job/146129311145"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664513049/job/146129311061"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664513049/job/146129310995"
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/39",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/50",
+      "head": "4304f73aec40f9ed794a0093c60801c8c294272d",
+      "draft": false,
+      "check_counts": {
+        "success": 9
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146129826704"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664517990/job/146129326714"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664517990/job/146129326629"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664517990/job/146129326596"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664517990/job/146129326302"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664517922/job/146129325804"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664517922/job/146129325793"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664517922/job/146129325782"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664517922/job/146129325528"
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/40",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/51",
+      "head": "411291c116363ef2fd44f36f5738f51d0fdcf7f0",
+      "draft": false,
+      "check_counts": {
+        "success": 9
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146129804594"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664521328/job/146129335370"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664521234/job/146129335326"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664521328/job/146129335320"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664521328/job/146129335280"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664521234/job/146129335228"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664521234/job/146129335091"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664521328/job/146129335036"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664521234/job/146129334884"
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/41",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/52",
+      "head": "3bd204495a131fbfa0b95ff17a112788087e7bdb",
+      "draft": true,
+      "check_counts": {
+        "success": 9
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146129609351"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664527889/job/146129356777"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664527889/job/146129356727"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664527889/job/146129356691"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664527889/job/146129356443"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664527834/job/146129356245"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664527834/job/146129356155"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664527834/job/146129356090"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664527834/job/146129355892"
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/42",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/53",
+      "head": "7ad399f15380030f871c25f66a2d760077a98e2e",
+      "draft": false,
+      "check_counts": {
+        "success": 9
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146129726381"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664530712/job/146129365125"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664530712/job/146129365117"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664530712/job/146129364982"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664530695/job/146129364967"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664530695/job/146129364932"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664530695/job/146129364843"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664530712/job/146129364788"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664530695/job/146129364587"
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/enkaypeter/quick-capture/pull/43",
+      "destination": "https://github.com/Mastek4Good/open-cms/pull/54",
+      "head": "e1825a369c04044703bbdbd619fb3771466f25f5",
+      "draft": true,
+      "check_counts": {
+        "success": 8,
+        "failure": 1
+      },
+      "checks": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/runs/146130254711"
+        },
+        {
+          "name": "Conventional PR title",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664535603/job/146129380300"
+        },
+        {
+          "name": "Lint & format",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664535603/job/146129380285"
+        },
+        {
+          "name": "Tests (Python 3.13)",
+          "status": "completed",
+          "conclusion": "failure",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664535603/job/146129380259"
+        },
+        {
+          "name": "Lockfile up to date",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664535603/job/146129380051"
+        },
+        {
+          "name": "CodeQL (javascript-typescript)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664535434/job/146129379941"
+        },
+        {
+          "name": "CodeQL (python)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664535434/job/146129379924"
+        },
+        {
+          "name": "Secret scan",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664535434/job/146129379805"
+        },
+        {
+          "name": "Dependency audit",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/Mastek4Good/open-cms/actions/runs/47664535434/job/146129379547"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "number": 4,
+      "state": "closed",
+      "state_reason": "completed",
+      "labels": [
+        "good first issue",
+        "sots-sprint",
+        "level: starter",
+        "size: S",
+        "testing week",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/4#issuecomment-7459548832"
+    },
+    {
+      "number": 5,
+      "state": "closed",
+      "state_reason": "completed",
+      "labels": [
+        "good first issue",
+        "sots-sprint",
+        "level: starter",
+        "size: S",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/5#issuecomment-7459549945"
+    },
+    {
+      "number": 6,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: intermediate",
+        "size: M",
+        "testing week",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/6#issuecomment-7459551058"
+    },
+    {
+      "number": 7,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "good first issue",
+        "sots-sprint",
+        "level: starter",
+        "size: S",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/7#issuecomment-7459552908"
+    },
+    {
+      "number": 8,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "good first issue",
+        "sots-sprint",
+        "level: starter",
+        "size: S",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/8#issuecomment-7459554333"
+    },
+    {
+      "number": 9,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: intermediate",
+        "size: M",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/9#issuecomment-7459555929"
+    },
+    {
+      "number": 10,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: intermediate",
+        "size: M",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/10#issuecomment-7459521557"
+    },
+    {
+      "number": 11,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "good first issue",
+        "sots-sprint",
+        "level: starter",
+        "size: S",
+        "testing week",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/11#issuecomment-7459523316"
+    },
+    {
+      "number": 12,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "good first issue",
+        "sots-sprint",
+        "level: starter",
+        "size: S",
+        "testing week",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/12#issuecomment-7459524676"
+    },
+    {
+      "number": 13,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: experienced",
+        "size: M",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/13#issuecomment-7459525792"
+    },
+    {
+      "number": 14,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: starter",
+        "size: S",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/14#issuecomment-7459526704"
+    },
+    {
+      "number": 15,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: intermediate",
+        "size: M",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/15#issuecomment-7459527764"
+    },
+    {
+      "number": 16,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: intermediate",
+        "size: M",
+        "testing week",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/16#issuecomment-7459529933"
+    },
+    {
+      "number": 17,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: starter",
+        "size: S",
+        "testing week",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/17#issuecomment-7459531353"
+    },
+    {
+      "number": 18,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "good first issue",
+        "sots-sprint",
+        "level: starter",
+        "size: S",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/18#issuecomment-7459532705"
+    },
+    {
+      "number": 19,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "good first issue",
+        "sots-sprint",
+        "level: starter",
+        "size: S",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/19#issuecomment-7459534317"
+    },
+    {
+      "number": 20,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "good first issue",
+        "sots-sprint",
+        "level: starter",
+        "size: S",
+        "testing week",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/20#issuecomment-7459535410"
+    },
+    {
+      "number": 21,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: intermediate",
+        "size: S",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/21#issuecomment-7459537348"
+    },
+    {
+      "number": 22,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: intermediate",
+        "size: M",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/22#issuecomment-7459538449"
+    },
+    {
+      "number": 23,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: intermediate",
+        "size: S",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/23#issuecomment-7459539444"
+    },
+    {
+      "number": 24,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: intermediate",
+        "size: M",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/24#issuecomment-7459541062"
+    },
+    {
+      "number": 25,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: intermediate",
+        "size: M",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/25#issuecomment-7459542228"
+    },
+    {
+      "number": 26,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: starter",
+        "size: S",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/26#issuecomment-7459544371"
+    },
+    {
+      "number": 27,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: intermediate",
+        "size: M",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/27#issuecomment-7459545976"
+    },
+    {
+      "number": 28,
+      "state": "open",
+      "state_reason": "reopened",
+      "labels": [
+        "sots-sprint",
+        "level: intermediate",
+        "size: M",
+        "testing week",
+        "needs-triage"
+      ],
+      "assignees": [],
+      "notice": "https://github.com/Mastek4Good/open-cms/issues/28#issuecomment-7459547500"
+    }
+  ],
+  "check_refresh_at": "2026-12-06T15:09:26.023627+00:00",
+  "known_ci_discrepancy": "ADR-010 and the development guide require/describe a Docker build job; it is absent from both the pre-migration destination CI and current unchanged CI. No Docker build verification is claimed.",
+  "source_43_remote_failure_confirmation": {
+    "run": "https://github.com/Mastek4Good/open-cms/actions/runs/47664535603",
+    "summary": "2 failed, 322 passed, 3 warnings in 91.12s",
+    "tests": [
+      "tests/test_demo_data.py::test_demo_cases_cover_every_project_and_have_a_key_worker",
+      "tests/test_demo_data.py::test_reset_reseeds_demo_data_in_the_new_shape"
+    ]
+  }
+}
