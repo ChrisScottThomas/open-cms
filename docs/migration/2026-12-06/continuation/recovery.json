@@ -1,0 +1,7 @@
+{
+  "bundle": "backups/migration-issue-39/continuation.bundle",
+  "sha256": "04fd32ae0302de2d867c5ff783d500a49d05a00e1862cc5eadeb28685633db3e",
+  "verified_refs": 112,
+  "restored_to": "/tmp/open-cms-continuation-recovered.git",
+  "result": "All recovery and contribution refs match after mirror restore. No remote or host touched."
+}

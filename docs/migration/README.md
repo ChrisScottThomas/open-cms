@@ -2,13 +2,17 @@
 
 Tracking [issue #39](https://github.com/Mastek4Good/open-cms/issues/39).
 
-Status: rehearsal in progress. Neither repository's main branch nor the live
-demo has been changed. Active source PRs remain open; replacements are not yet
-verified. This record does not announce a completed migration.
+Status: approved destination publication complete after merged PR #40. Thirteen
+replacement PRs retain the original contributions and four draft flags. The
+[migration-record PR #55](https://github.com/Mastek4Good/open-cms/pull/55) awaits
+normal review and merge. Source notices and remaining verification work keep
+[issue #39](https://github.com/Mastek4Good/open-cms/issues/39) open.
 
-The [6 December rehearsal evidence](2026-12-06/README.md) contains the issue and
-PR ledger, checks and recovery result. Its [machine-readable mapping](2026-12-06/rehearsal/mapping.json)
-retains exact heads and conflict previews; the inventory holds original discussions.
+Use the [published mapping](2026-12-06/continuation/publication.json) and
+[continuation record](2026-12-06/continuation/README.md) for current issue/PR
+URLs, claims, results and limitations. The [earlier rehearsal evidence](2026-12-06/README.md)
+and [initial mapping](2026-12-06/rehearsal/mapping.json) remain historical records;
+their null replacement fields describe preparation before publication.
 
 ## Repository and guidance decisions
 
@@ -34,24 +38,21 @@ This consolidation is preparation for review, not authority to close either PR.
 Destination ADR-010 remains unchanged. Source ADR-010 is retained as
 [ADR-011](../adrs/011-repository-and-deployment-continuity.md), with provenance
 and its original continuity constraint. [ADR-012](../adrs/012-development-migration.md)
-proposes the development/deployment split and awaits the cutover decision.
+records the accepted development cutover and temporary delivery gap.
 
 ## Deployment and communications
 
 Chris Scott Thomas confirmed that he operates the demo and that the team uses
-Slack. These facts were supplied in the implementation conversation on
-6 December 2026. Still required:
+Slack. After PR #40 merged, he authorised development cutover on 6 December 2026
+and accepted a temporary delivery gap while the demo URL changes. The deployed
+SHA and update/recovery mechanism are unknown. These facts no longer block
+moving development; see [ADR-012](../adrs/012-development-migration.md).
 
-- Actual demo URL and deployed full commit SHA, checked against the running host.
-- Update mechanism, access and recovery procedure, confirmed by the operator.
-- A verified route from reviewed destination changes to the host, or explicit
-  acceptance of a delivery gap with an owner and review date.
-- Source maintainer authorised to post redirect/supersession notices.
-- Slack channel, sender and recorded cutover agreement.
-
-Empty GitHub deployment records do not establish any of these facts. Do not
-change the running host during rehearsal. Record operator-observed availability
-and deployed SHA before and after preparation; no host check has yet been made.
+Chris will post the Slack update himself. No agent Slack publication or deployment
+is authorised. Verify the replacement demo's URL, revision and recovery procedure
+before relying on it for another demonstration. Source redirect/supersession
+notices still need an authorised source maintainer because current access is
+read-only. Record that limitation when reporting cutover progress.
 
 ## Capture and refresh
 
@@ -71,7 +72,8 @@ so compare main/branch/PR heads again before executing changes.
 
 Consult the mapping before any GitHub write. Reuse matched SOTS issues; never
 create a duplicate because a destination issue is closed. Leave parked issues
-closed during rehearsal. Summarise claims with author names and source links;
+closed during rehearsal. The approved publication has now reconciled their states.
+Summarise claims with author names and source links;
 copied comments and reviews are historical evidence, not native approvals.
 Verify assignee access before assigning an account. Preserve existing labels
 and assess each of the five triage labels from evidence; `ready-for-agent` on
@@ -99,10 +101,10 @@ the migration does not propagate to feature issues.
 6. Run existing application tests and destination quality/security checks for
    the baseline and each changed contribution. Check affected worker workflows
    at 375px with fictional data. Record commands, results and blocked checks.
-7. Once operator and maintainer gates are met, record the accepted cutover,
+7. Use the accepted development decision in ADR-012,
    compare a final inventory, reconcile issue states and triage, verify all
    replacement PRs and main checks, and coordinate authorised source notices.
-8. Publish the Slack announcement only after that verification. Retain source
+8. Give Chris the verified migration summary for his Slack announcement. Retain source
    discussions and hosting dependencies; do not archive or delete them.
 
 Local recovery refs use `refs/migration/issue-39/{source,destination}/` with
@@ -116,8 +118,8 @@ main, mirror-push, delete source discussions or interrupt the host to test rollb
 
 ## Slack announcement draft
 
-Hold until verification and agreed cutover. The sender must fill the deployment
-facts from operator evidence, and remove these drafting instructions before posting.
+Draft for Chris to post after migration verification. Record the delivery gap
+plainly; only include a replacement demo link after checking it.
 
 > Quick Capture development now lives at https://github.com/Mastek4Good/open-cms.
 > Please raise issues there and open PRs from your fork against its main branch.
@@ -125,8 +127,9 @@ facts from operator evidence, and remove these drafting instructions before post
 > it before starting duplicate work. Replacement PRs link to original discussions,
 > and unfinished contributions remain drafts. Follow CONTRIBUTING.md and use
 > `uv sync --locked` for local development and `uv run pytest -q` for tests.
-> The demo remains at [operator-confirmed URL], running [verified full SHA].
-> [State the agreed delivery route or accepted temporary gap, owner and review date.]
+> The demo URL is changing. There is a temporary delivery gap, owned by Chris
+> Scott Thomas; he will review demo arrangements before the next demonstration.
+> No new demo URL or deployed revision has been verified yet.
 > Local checks do not mean a change is deployed. Continue using fictional data only.
 
 AI assistance: Codex collected migration evidence, reconciled histories and

@@ -55,3 +55,16 @@ For deployment or live-data questions, read the
 [deployment guide](docs/operations/deployment.md) and
 [go-live checklist](docs/operations/go-live-checklist.md). A merged PR or a
 working demo does not establish readiness for live data.
+
+## Agent skills
+
+For repository engineering skills, read the configured
+[issue tracker](docs/agents/issue-tracker.md),
+[triage vocabulary](docs/agents/triage-labels.md) and
+[domain/ADR conventions](docs/agents/domain.md). They are already configured;
+preserve them when an upstream setup default differs. This file and
+`CONTRIBUTING.md` remain the canonical project rules.
+
+The [contributor skill guide](docs/agent-workflow.md) covers project-local restore,
+discovery, invocation and updates. Installed skills do not grant GitHub, merge
+or deployment authority, and assistant-specific instructions remain pointers here.
