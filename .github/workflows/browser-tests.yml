@@ -1,0 +1,61 @@
+name: Mobile browser checks
+
+on:
+  workflow_call:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Optional branch, tag, SHA or PR merge ref to test (defaults to selected branch)
+        required: false
+        type: string
+      prove_layout_failure:
+        description: Intentionally fail the landing-page overflow check to verify failure artifacts
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: browser-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  browser:
+    name: Chromium at 375px
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref || github.sha }}
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+          python-version: "3.13"
+      - name: Record the actual checked-out revision
+        id: revision
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - run: uv sync --locked --group browser
+      - run: uv run --group browser python -m playwright install --with-deps chromium
+      - name: Run the same browser suite as local development
+        env:
+          PROVE_LAYOUT_FAILURE: ${{ inputs.prove_layout_failure || false }}
+        run: |
+          args=()
+          if [ "$PROVE_LAYOUT_FAILURE" = "true" ]; then
+            args+=(--prove-layout-failure -k landing)
+          fi
+          uv run --group browser pytest -c pytest-browser.ini -q "${args[@]}"
+      - name: Keep review screenshots and failure evidence
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: browser-${{ steps.revision.outputs.sha }}-375px-${{ github.run_id }}-${{ github.run_attempt }}
+          path: browser-artifacts/
+          if-no-files-found: warn
+          retention-days: 14

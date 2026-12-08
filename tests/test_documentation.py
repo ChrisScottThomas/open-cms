@@ -83,25 +83,12 @@ def test_the_user_guides_warn_in_plain_language():
         assert "Do not" in opening and "real" in opening, path
 
 
-def test_every_relative_link_in_the_operations_docs_resolves():
-    """A broken link to the checklist is the same as no checklist."""
+def test_every_relative_link_in_documentation_resolves():
+    root_docs = [pathlib.Path(name) for name in ("README.md", "CONTRIBUTING.md", "GLOSSARY.md")]
     broken = []
-
-    for path in pathlib.Path("docs").rglob("*.md"):
-        for target in re.findall(r"\]\((?!https?://|#)([^)#]+)", path.read_text()):
+    for path in [*root_docs, *pathlib.Path("docs").rglob("*.md")]:
+        for target in re.findall(r"\]\((?!https?://|#)([^)#]+)(?:#[^)]*)?\)", path.read_text()):
             if not (path.parent / target).resolve().exists():
                 broken.append(f"{path} -> {target}")
-
-    assert broken == []
-
-
-def test_the_readme_links_resolve():
-    broken = [
-        target
-        for target in re.findall(
-            r"\]\((?!https?://|#)([^)#]+)", pathlib.Path("README.md").read_text()
-        )
-        if not pathlib.Path(target).exists()
-    ]
 
     assert broken == []
