@@ -1,13 +1,15 @@
 # ADR-011: Keep the current repository until deployment can transfer
 
-Status: Accepted continuity constraint, retained from source PR #44
+Status: Superseded for development location by ADR-012 on 2026-12-06;
+retained as the historical source decision from PR #44
 
 Source: [PR #44](https://github.com/enkaypeter/quick-capture/pull/44), commit
 `3d83e9df3f5d106ff81802b17ade4a0b6729a8f8`. Originally numbered ADR-010;
 renumbered here because destination ADR-010 already records uv and quality gates.
 The original decision below uses “here” for `enkaypeter/quick-capture`.
-[ADR-012](012-development-migration.md) is a proposal to replace this constraint
-at an agreed cutover; importing this record does not accept that proposal.
+[ADR-012](012-development-migration.md) records Chris Scott Thomas’s later
+decision to move development and accept a temporary demo delivery gap. The
+original source decision below remains unchanged for provenance.
 
 Quick Capture is developed by volunteers for Simon on the Streets. The project
 intends to move to another repository, but `enkaypeter/quick-capture` currently

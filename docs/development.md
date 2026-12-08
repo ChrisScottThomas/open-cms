@@ -16,8 +16,8 @@ raising a pull request, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 The reasoning behind these choices is recorded in [ADR-010](adrs/010-uv-and-automated-quality-gates.md).
 
-The same checks run locally (pre-commit) and remotely (CI), so a clean local
-run should mean a green pull request.
+Local hooks and CI share the same lint, test and hygiene tools. CI selects
+checks based on the PR's changed files and also runs GitHub-specific checks.
 
 ## Setup
 
@@ -96,8 +96,8 @@ them and commit again. Run all hooks on demand with:
 uv run pre-commit run --all-files
 ```
 
-Hooks can be bypassed with `--no-verify`, but CI runs the same checks and will
-fail the pull request.
+Hooks can be bypassed with `--no-verify`. CI still runs the checks that apply
+to the pull request.
 
 ### Running tools directly
 
@@ -123,21 +123,33 @@ code; add an ignore only with a reason.
 | Job | What it does |
 | --- | --- |
 | Lockfile up to date | `uv lock --check` — fails if `uv.lock` is stale |
-| Lint & format | `uv sync --locked`, `ruff check`, `ruff format --check`, hygiene hooks |
+| Lint & format | `uv sync --locked`, `ruff check`, `ruff format --check` |
 | Tests | `uv sync --locked`, `pytest` |
-| Docker build | builds the development image (does not push) |
+| File hygiene | Runs the repository's pre-commit hygiene hooks |
 | Conventional PR title | PR titles must follow Conventional Commits |
 
 `--locked` makes CI fail rather than silently re-resolve, so CI always tests
 exactly what is in `uv.lock`.
 
-### `security.yml` — pull requests, pushes to `main`, and weekly (Monday)
+### `security.yml` — called by PR validation, runs on `main` and weekly (Monday)
 
 | Job | What it does |
 | --- | --- |
-| Dependency audit | `pip-audit` over the locked runtime dependencies. **Report-only** (`continue-on-error`) until currently known advisories are resolved; remove that line to make it blocking |
+| Dependency audit | `pip-audit` over the locked runtime dependencies. A failure blocks full PR validation |
 | CodeQL | static analysis for Python and JavaScript/TypeScript (vendored code excluded) |
 | Secret scan | the gitleaks CLI (MIT) over the full git history, version pinned and checksum verified. Known false positives are listed by fingerprint in `.gitleaksignore` |
+
+### Dependency audit baseline
+
+On 7 December 2026, the [security run on `main`](https://github.com/Mastek4Good/open-cms/actions/runs/47852989728/job/146746321787)
+at revision `fc5eb3e` reported no known vulnerabilities in the locked runtime
+dependencies. The lockfile last changed in commit `26e0f3a`. The baseline
+required no dependency changes or exceptions for
+[#66](https://github.com/Mastek4Good/open-cms/issues/66).
+
+In a controlled local check, `pip-audit` reported an advisory from a fictional
+PyPI response and exited with status 1. The PR validation tests verify that a
+failed audit blocks full validation and that documentation-only PRs skip it.
 
 ### Dependabot
 
@@ -145,10 +157,39 @@ Weekly pull requests for Python dependencies (uv, grouped into one PR) and
 GitHub Actions; monthly for the Docker base image. Dependabot updates
 `uv.lock` too, so these PRs go through the same CI.
 
-### Suggested branch protection
+### Merge enforcement
 
-In repository settings, require the CI jobs (Lockfile, Lint & format, Tests,
-Docker build, PR title) to pass before merging to `main`.
+[ADR-013](adrs/013-pull-request-merge-enforcement.md) describes the proposed
+required checks, review rule and rollout. Open the **PR validation** check
+summary in **CI** to see which checks ran and why. A documentation-only PR runs
+documentation tests, link checks, file hygiene, secret scanning and PR title
+validation. The documentation allowlist covers `README.md`, `CONTRIBUTING.md`,
+`GLOSSARY.md`, Markdown under `docs/` and supported images under `docs/images/`.
+All other PRs run the full suite, including the required dependency audit.
+Current workflows do not build the local development Docker image listed in
+ADR-010.
+
+### Recurring validation failures
+
+PR failures stay on the PR. The recurring failure workflow looks at failed
+CI, browser and security runs on `main`, including scheduled security runs.
+It identifies a failure by workflow, job and first failed step. If there is
+no failed step, it uses the job failure itself.
+
+A matching failure in two distinct runs triggers an issue with
+`needs-triage`. Two runs can test the same commit. Retrying a run counts once.
+The workflow uses the available Actions history for earlier occurrences.
+It links the run and revision and adds later occurrences to the same issue.
+
+## Browser tests at phone width
+
+The separate [browser-testing guide](browser-testing.md) covers the locked
+Playwright/pytest suite, temporary local server and fictional fixtures. Run
+`uv run --group browser pytest -c pytest-browser.ini -q` after installing managed
+Chromium as described there. The ordinary `uv run pytest -q` suite remains
+independent and does not launch a browser. **CI** calls **Mobile browser checks**
+for PRs that need the full suite. The browser workflow also runs on pushes to
+`main` and supports manual runs. Review its screenshots as well as assertions.
 
 ## Docker
 
