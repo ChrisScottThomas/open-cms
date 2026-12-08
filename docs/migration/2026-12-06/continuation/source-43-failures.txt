@@ -1,0 +1,51 @@
+........................................................................ [ 22%]
+......................................................F....F............ [ 44%]
+........................................................................ [ 66%]
+........................................................................ [ 88%]
+....................................                                     [100%]
+=================================== FAILURES ===================================
+__________ test_demo_cases_cover_every_project_and_have_a_key_worker ___________
+
+demo_cases = [<Case DEMO-OUTREACH-001>, <Case DEMO-CLIENT-002>, <Case DEMO-UNKNOWN-003>, <Case DEMO-GP-004>, <Case DEMO-HOUSING-005>, <Case DEMO-DROPIN-006>, ...]
+
+    def test_demo_cases_cover_every_project_and_have_a_key_worker(demo_cases):
+>       assert {case.project for case in demo_cases} == set(Project.CHOICES)
+E       AssertionError: assert {'core', 'eu', 'settled'} == {'core', 'eu'...accomodation'}
+E
+E         Extra items in the right set:
+E         'settled-hotels'
+E         'settled-temp-accomodation'
+E         Use -v to get more diff
+
+tests/test_demo_data.py:38: AssertionError
+________________ test_reset_reseeds_demo_data_in_the_new_shape _________________
+
+app = <Flask 'app'>
+demo_cases = [<[DetachedInstanceError('Instance <Case at 0x10f08ccd0> is not bound to a Session; attribute refresh operation cannot...ot bound to a Session; attribute refresh operation cannot proceed') raised in repr()] Case object at 0x10f08d1d0>, ...]
+
+    def test_reset_reseeds_demo_data_in_the_new_shape(app, demo_cases):
+        reset_demo_data(app.config)
+
+        reseeded = Case.query.filter(Case.identifier.like("DEMO-%")).all()
+        assert len(reseeded) == 10
+>       assert {case.project for case in reseeded} == set(Project.CHOICES)
+E       AssertionError: assert {'core', 'eu', 'settled'} == {'core', 'eu'...accomodation'}
+E
+E         Extra items in the right set:
+E         'settled-hotels'
+E         'settled-temp-accomodation'
+E         Use -v to get more diff
+
+tests/test_demo_data.py:84: AssertionError
+=============================== warnings summary ===============================
+tests/test_access_logging.py::test_downloading_an_attachment_is_recorded
+tests/test_authentication.py::test_an_admin_can_unlock_an_account
+tests/test_demo_data.py::test_demo_consent_images_can_be_downloaded
+  /Users/chris.scott-thomas/github/open-cms/.venv/lib/python3.13/site-packages/flask_sqlalchemy/query.py:30: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+    rv = self.get(ident)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_demo_data.py::test_demo_cases_cover_every_project_and_have_a_key_worker
+FAILED tests/test_demo_data.py::test_reset_reseeds_demo_data_in_the_new_shape
+2 failed, 322 passed, 3 warnings in 60.56s (0:01:00)

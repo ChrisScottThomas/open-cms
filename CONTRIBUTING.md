@@ -44,9 +44,18 @@ development setup is not a production deployment.
 ## Pick up and hand over work
 
 Use the [destination tracker](https://github.com/Mastek4Good/open-cms/issues).
-During rehearsal, SOTS issues are deliberately parked closed with `needs-triage`.
+The [migration record](docs/migration/README.md) maps existing requirements,
+contributor claims and replacement PRs. Check it before starting work. Reopened
+SOTS issues retain `needs-triage`; delivered CI and guidance issues remain closed.
 An open issue is not automatically `ready-for-agent`: scope, dependencies and
 human decisions must support that label. Preserve other labels when triaging.
+
+An issue is ready to pick up when it states the expected outcome, observable
+acceptance criteria, and any dependencies or decisions that affect the work.
+Use `ready-for-agent` when an agent can implement and verify the work within
+that scope, or `ready-for-human` when the work requires human implementation or
+judgement. Resolve questions that change what should be built before marking
+the issue ready.
 
 1. Check existing comments and PRs, then comment on the issue to say you are
    taking it. Keep one active issue at a time where practical.
@@ -76,21 +85,59 @@ important distinction is the repository each remote points to.
 
 Push your branch to **your fork** and open a PR against **`main` on
 `Mastek4Good/open-cms`**. Do not rely on being able to create an upstream
-branch. This is the destination contribution workflow. During the
-[migration rehearsal](docs/migration/README.md), existing source work continues
-until the agreed cutover. Check the mapping before opening a replacement issue
-or PR. [ADR-011](docs/adrs/011-repository-and-deployment-continuity.md) records
-the continuity constraint; ADR-012 proposes the cutover conditions.
+branch. Development now uses this destination under
+[ADR-012](docs/adrs/012-development-migration.md), with a temporary demo delivery
+gap. Check the [migration mapping](docs/migration/README.md) before opening a
+replacement issue or PR. Original source discussions remain available; source
+redirects and closures require an authorised source maintainer.
 
 Use Conventional Commits for commits and PR titles, such as `fix: preserve the follow-up date`.
 Keep each PR to one issue or one coherent outcome. Aim for about 400 changed
 lines excluding tests where practical; this is a review aid, not a hard limit.
 Explain larger changes and split independent work where useful.
 
-Fill in the [PR template](.github/pull_request_template.md). Link the issue;
-use `Closes #<number>` only if the PR fulfils it. Resolve review comments and
-keep the branch ready as upstream changes. When concurrent PRs change the schema,
-check their migration order and compatibility before final review.
+Fill in the [PR template](.github/pull_request_template.md) and link the issue
+in the PR description. If the PR fulfils the issue, **add `Closes #<number>`
+before merge** so GitHub closes it when the PR merges into `main`. Use a
+separate closing keyword for each issue the PR fulfils. If work remains on
+the issue, use `Refs #<number>` and say what remains.
+
+Before merging a PR that fulfils an issue, verify that the issue appears in
+the PR's **Development** section. GitHub explains how to
+[link a PR to an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue).
+
+Resolve review comments and keep the branch ready as upstream changes. When
+concurrent PRs change the schema, check their migration order and compatibility
+before final review.
+
+### Show how you verified the change
+
+Connect each changed acceptance criterion to the automated or manual check
+that verifies it. Add automated coverage where the existing suite would miss
+a regression, starting with gaps that could affect case access, audit history
+or existing case data.
+
+Use GitHub's Checks tab for automated results. Use the PR checklist for
+conclusions that require judgement. Explain whether an open item is pending,
+blocked or not applicable. Review recurring gaps across PRs to identify
+behaviour CI could verify.
+
+Fix defects introduced by your PR in that PR. If a check or review confirms an
+existing defect or exposes a validation gap that needs separate work, link the
+existing issue or raise one. Describe what escaped, which check should catch
+it, and how to verify the new check. Link the PR or CI run as evidence.
+
+Before marking a screen change ready for review, include a screenshot of the
+changed state at 375px in the PR body or a short recording if the reviewer
+needs to see a sequence. Use fictional data. A screenshot from the current
+Playwright run counts when it shows the change. Link the run and tested
+revision. If evidence is pending, name the scenario and what still needs
+capturing in the draft PR. See the [browser testing guide](docs/browser-testing.md).
+
+For example, an issue to retain a Reports date range could ask a worker to
+select a range, open another page, then return to Reports and see the same
+range. The draft PR links the issue, names the browser test that checks the
+sequence and includes a 375px screenshot of the restored range.
 
 ## Peer review and final merge
 
@@ -104,6 +151,8 @@ Peer review prepares a PR for final review. It does not confer merge authority
 or guarantee that GitHub counts the review towards a required approval. The
 repository owner, or a maintainer granted the appropriate permissions, gives
 final sign-off and merges. Permissions remain unchanged by this guidance.
+[ADR-013](docs/adrs/013-pull-request-merge-enforcement.md) describes the
+proposed GitHub merge rules and fork rehearsal.
 
 Authors remain responsible for resolving findings. If a revision materially
 changes reviewed behaviour, ask for another look at that change. Reviewers and
@@ -128,6 +177,7 @@ Use each document for its purpose:
 
 - `AGENTS.md` gives coding assistants immediate instructions and pointers.
 - This guide owns the contribution process and definition of done.
+- The [glossary](GLOSSARY.md) defines agreed Quick Capture terms.
 - [Architecture](docs/architecture.md) describes the system; user and operations
   guides describe how to use and operate it.
 - [ADRs](docs/adrs) record lasting decisions and their reasons. Add an ADR when
@@ -148,6 +198,10 @@ implementation alone silently changes an accepted decision. Update affected docs
 alongside the agreed change and link unresolved discrepancies for follow-up.
 
 ## Using coding assistants
+
+The [shared agent skill guide](docs/agent-workflow.md) explains the pinned
+project-local Matt Pocock suite, supported clients and issue-to-PR workflow.
+It is optional tooling; contributors without an assistant follow this same guide.
 
 AI assistance is welcome. You own the resulting change: read and understand it,
 verify it, answer review questions and correct problems. Disclose substantial
@@ -182,7 +236,10 @@ one maintained home.
   audit logging; preserve authorisation, CSRF and encryption controls. See
   [security controls](docs/operations/security-controls.md) for the details.
 - Check UI changes at 375px wide, with usable tap targets and the charity's
-  agreed language. Provide screenshots where they help review.
+  agreed language. Run the separate [browser suite](docs/browser-testing.md)
+  for affected UI work and review its screenshots; the normal pytest suite does
+  not render browser layouts. Record any real-phone checks and limitations using
+  the guide's checklist. Provide screenshots where they help review.
 - Update affected demo data, user guides, architecture and operational guidance.
   A change should not leave conflicting instructions for the next contributor.
 - Use fictional data throughout. Use vendored browser assets and existing private
