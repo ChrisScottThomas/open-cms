@@ -633,11 +633,13 @@ Detailed rationale for significant decisions is documented in `/docs/adrs/`:
 - [ADR-012: Development Migration](adrs/012-development-migration.md) — accepted development cutover and temporary delivery gap
 - [ADR-013: Pull Request Merge Enforcement](adrs/013-pull-request-merge-enforcement.md) — proposed GitHub checks and human approval for `main`
 
+- [ADR-014: Browser Storage and Offline Capture](adrs/014-browser-storage-and-offline-capture.md) — private server drafts, explicit submission and unsaved-change warnings
+
 ## Future Considerations
 
 - **Database migration** — Alembic for schema versioning when moving to Postgres
 - **Real-time collaboration** — WebSocket updates when multiple workers view the same case
-- **Offline support** — extend the service worker to queue writes when connectivity is poor
+- **Draft saving** — start with private server-backed interaction drafts and keep offline changes in the open page, as agreed in [ADR-014](adrs/014-browser-storage-and-offline-capture.md)
 - **W3W Business plan** — upgrade to enable GPS → what3words auto-conversion
 - **Audit archival** — archive audit entries older than N months to manage table growth
 - **User administration** — role changes and account deactivation (the `Accounts` screen currently lists accounts and unlocks them)
